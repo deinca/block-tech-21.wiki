@@ -12,3 +12,8 @@ Zorg ervoor dat je:
 * 3. je alle bestanden bij de bewerking door eerst te controleren met `git status` of toegeven als bestanden niet toegevoegd zijn door: `git add .` alle bestande of één  `git add FILENAME`
 * 4. geef je bewerkingen aan door `git commit -m "Your modifications" -m "Your description"`
 * 5. als je klaar bent met al die stappen kan je via de CLI je werk **pushen** door `git push name-rapo or GIT-URL`
+
+Bronnen voor beginners
+[hello-word getting-started github](https://guides.github.com/activities/hello-world/)
+[Documentation github](https://guides.github.com/features/wikis/#creating-your-wiki)
+[Github git uitleg](https://guides.github.com/introduction/flow/)
