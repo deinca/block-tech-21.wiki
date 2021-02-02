@@ -14,6 +14,6 @@ Zorg ervoor dat je:
 * 5. als je klaar bent met al die stappen kan je via de CLI je werk **pushen** door `git push name-rapo or GIT-URL`
 
 Bronnen voor beginners
-[hello-word getting-started github](https://guides.github.com/activities/hello-world/)
-[Documentation github](https://guides.github.com/features/wikis/#creating-your-wiki)
-[Github git uitleg](https://guides.github.com/introduction/flow/)
+* [hello-word getting-started github](https://guides.github.com/activities/hello-world/)
+* [Documentation github](https://guides.github.com/features/wikis/#creating-your-wiki)
+* [Github git-flow uitleg](https://guides.github.com/introduction/flow/)
