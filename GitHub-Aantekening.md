@@ -1,4 +1,6 @@
 # Werken met Git en Github
+Hieronder heb ik een korte uitleg voor mezelf gezet om te kunnen werken met Git en Github om via de CLI.
+
 Zorg ervoor dat je:
 * 1.1 je repo cloned `git clone name-rapo or URL`
 * 1.2 je in de geclonede folder zit `cd name-file`
