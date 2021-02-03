@@ -1,6 +1,5 @@
 # LAB 1
 
-## Aantekeningen voor BE
 Node.js is een omgeving waar gebruik maakt om de browser te gebruiken om paginas te aan te maken. Zo maakt je een website dynamisch.
 Javascript laad van boven naar beneden
 
