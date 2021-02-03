@@ -114,3 +114,23 @@ console.log( ditIsEenObject[0].name + ' houdt van '  + ditIsEenObject[0].events)
 console.log(ditIsEenObject[1].name + ' houdt van '  + ditIsEenObject[1].events);
 //-> loquino houdt van Fitness,Rappen,Dealen,Drinken
 ```
+### Mutiability
+Objecten kunnen veranderd worden door twee manieren:
+door ze letterlijk te kopiëren in een varibel
+door een ze te los te veranderen door de `=` operator.
+zie de voorbeeld hieronder:
+```js
+
+const object1 = { name: 'Pina Colada'};
+const object2 = object1;
+const object3 = { name:'Malibu'};
+ 
+object3.name = 'Cocosnoot';
+ 
+console.log(object2.name);
+// -> Pina colada
+ 
+console.log(object3.name);
+// -> Malibu
+ 
+```
