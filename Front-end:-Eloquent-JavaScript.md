@@ -94,3 +94,23 @@ console.log(Object.keys(ditIsEenObject));
 console.log(Object.assign(ditIsEenObject, {age: 10, events: ['lezens', 'muziek-luisteren'],}));
 //-> {name: 'deinca', legs: 5, age: 10, events: [ 'lezens', 'muziek-luisteren']}
 ```
+Zoals je hierboven zag heb ik een een Array gebruikt binnen een object. Dit komt omdat je binnen een property van een object ook een specifieke Array kan aanmaken om een aantal waardes erbij toe te voegen. Maar je kan ook een Array aanmaken met verschillende objecten zoals hieronder:
+```js
+const ditIsEenObject = [
+    {
+    name: 'deinca',
+    events: ['Lezen', 'Muziek-luisteren', 'Leren', 'Koken', 'Slapen']
+    },
+    { 
+    name: 'loquino',
+    events: ['Fitness', 'Rappen', 'Dealen', 'Drinken']
+    }
+    
+
+];
+console.log( ditIsEenObject[0].name + ' houdt van '  + ditIsEenObject[0].events);
+//-> deinca houdt van Lezen,Muziek-luisteren,Leren,Koken,Slapen
+
+console.log(ditIsEenObject[1].name + ' houdt van '  + ditIsEenObject[1].events);
+//-> loquino houdt van Fitness,Rappen,Dealen,Drinken
+```
