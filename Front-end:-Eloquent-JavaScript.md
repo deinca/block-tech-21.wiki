@@ -19,6 +19,7 @@ Er zijn twee manieren om aan de (waardes) properties te komen, dat kan door:
 
 ### Methods
 Properties die functies uitvoeren worden ook genoemd als METHODS
+
 Bijvoorbeeld:
 ```js
 
