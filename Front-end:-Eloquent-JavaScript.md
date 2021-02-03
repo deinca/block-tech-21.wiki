@@ -10,8 +10,13 @@ const waardes = [1, 2, 3, 4, 5] // de array heeft  6 digits/waardes
 console.log(waardes[1]) // haal de waarde 1 van de array
 // -> 2
 ```
-Het is belangrijk om te weten dat als je met waardes werkt dat de computer van 0 begint te tellen. Dit heet de zero-based counting.
-
+Het is belangrijk om te weten dat als je met waardes werkt dat de computer van 0 begint te tellen. Dit heet de zero-based counting. Hieronder heb ik een complexe voorbeeld erbij gezet. Als het begrijpt ben je de BOMB 💣 !
+```js
+let waardes = [1, 2, 3, 4];
+let theNames = ["Deinca Yati", "Loquino Whitehood"];
+console.log(theNames[waardes[0]] + ' '+ theNames[0]);
+//-> Loquino Whitehood Deinca Yati
+```
 ### Properties
 Er zijn twee manieren om aan de (waardes) properties te komen, dat kan door:
 * `waardes.x`  Hiermee roep je het letterlijke waarde op of een binding of een METHOD
