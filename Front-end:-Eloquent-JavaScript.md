@@ -134,7 +134,7 @@ console.log(object3.name);
 // -> Malibu
  
 ```
-### Eigen data aanmaken (even tussen door coderen)
+### Eigen data aanmaken (even tussen door eigen code maken)
 Hieronder heb ik een legen array gemaakt waar alle data wordt ingeladen met de functie die eronder is gemaakt. De functie geeft een aantal parameters als property namen en waardes als jaren. Binnen de functie zeg ik dat de admin functie de personen array moet pakken en met de `.push` method de namen en jaren in een object moet gaat zetten. Dit maakt het mij mogelijk dat ik buiten de functies personen met namen en aantal jaren kan administreren 😃 'Ouuyeah! I am a real NERD 🤓'
 
 ```js
