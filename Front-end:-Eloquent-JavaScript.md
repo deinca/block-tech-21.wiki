@@ -72,3 +72,20 @@ console.log(ditIsEenObject.events);
 console.log('legs' in ditIsEenObject); // door de -in- operator te gebruiken heb ik gekeken of de property legs bestaat in het object
 //-> false
 ```
+
+Wil je kijken welke namen je object heeft dan gebruik je de function `Object.keys`.
+
+Wil je de properties kopiëren van een object en dat toevoegen in een ander object dan gebruik je `Object.assign`
+
+```js
+const ditIsEenObject = {
+    name: 'deinca',
+    legs: 5
+};
+
+console.log(Object.keys(ditIsEenObject));
+//-> ['name', 'legs']
+
+console.log(Object.assign(ditIsEenObject, {age: 10, events: ['lezens', 'muziek-luisteren'],}));
+//-> {name: 'deinca', legs: 5, age: 10, events: [ 'lezens', 'muziek-luisteren']}
+```
