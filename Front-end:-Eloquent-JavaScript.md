@@ -34,3 +34,41 @@ console.log(vijfOpeenRij.pop(5))
 // .pop is een andere JS METHOD, deze methode laat alleen de 5 die is aangemaakt in de array. 
 
 ```
+
+### Objects
+Objecten kunnen verschillende properties(waardes) hebben en zitten tussen de accolades `{ }`. 
+Hieronder leg ik een object uit:
+```js
+const ditIsEenObject = {
+//binnen het Object vind je properties
+name: “deinca”,
+// dit een property van een object ( als je meerderde proerties erbij toe wil voegen dan zet je een ,  erbij 
+age: 15,
+// elk property heeft een naam : en een waarde (deze kan van alles zijn zelf een array)
+events: [“lezen”, “muziek-luisteren”]
+}
+```
+Als een property niet is beschreven zoals hierboven dan krijg je een `undefined` terug. 
+Je kan altijd een property veranderen (ook al bestaat het niet in je object) door het volgende te doen:
+```js
+const ditIsEenObject = {
+    name: 'deinca',
+    legs: 5
+};
+
+ditIsEenObject.age = 10;
+
+delete ditIsEenObject.legs; // Je kan ook een property verwijderen door de `delete` operate te gebruiken
+
+console.log(ditIsEenObject.name);
+//-> deinca
+
+console.log(ditIsEenObject.age);
+//-> 10
+
+console.log(ditIsEenObject.events);
+//-> Undefined
+
+console.log('legs' in ditIsEenObject); // door de -in- operator te gebruiken heb ik gekeken of de property legs bestaat in het object
+//-> false
+```
