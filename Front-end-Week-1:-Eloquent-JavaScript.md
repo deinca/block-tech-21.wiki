@@ -1,0 +1,35 @@
+# Week 1
+
+## Chapter 4
+### Datatypes
+De datatypes zitten meestal in een array deze zien er als volgt uit:
+`[1, 2, 3, 4, 5]`
+In deze array staan alleen waardes op, deze kan je vervolgens oproepen door ze in een variabel te plaatsen waardoor je met de brackets een bepaalde waarde kan opvragen. Zie de voorbeeld hieronder:
+```js
+const waardes = [1, 2, 3, 4, 5] // de array heeft  6 digits/waardes 
+console.log(waardes[1]) // haal de waarde 1 van de array
+// -> 2
+```
+Het is belangrijk om te weten dat als je met waardes werkt dat de computer van 0 begint te tellen. Dit heet de zero-based counting.
+
+## Properties
+Er zijn twee manieren om aan de (waardes) properties te komen, dat kan door:
+* `waardes.x`  Hiermee roep je het letterlijke waarde op of een binding of een METHOD
+* `waardes[x]` Hiermee roep je de waarde op van een array
+
+## Methods
+Properties die functies uitvoeren worden ook genoemd als METHODS
+Bijvoorbeeld:
+```js
+
+let vijfOpeenRij = [1, 2, 3,] // dit is een array met waardes
+
+vijfOpeenRij.push(4) 
+// .push is een JavaScript METHOD, deze methode voegt een 4 in de bovenstaande array
+
+vijfOpeenRij.push(5)
+
+console.log(vijfOpeenRij.pop(5)) 
+// .pop is een andere JS METHOD, deze methode laat alleen de 5 die is aangemaakt in de array. 
+
+```
