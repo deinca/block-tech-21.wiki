@@ -12,12 +12,12 @@ console.log(waardes[1]) // haal de waarde 1 van de array
 ```
 Het is belangrijk om te weten dat als je met waardes werkt dat de computer van 0 begint te tellen. Dit heet de zero-based counting.
 
-## Properties
+### Properties
 Er zijn twee manieren om aan de (waardes) properties te komen, dat kan door:
 * `waardes.x`  Hiermee roep je het letterlijke waarde op of een binding of een METHOD
 * `waardes[x]` Hiermee roep je de waarde op van een array
 
-## Methods
+### Methods
 Properties die functies uitvoeren worden ook genoemd als METHODS
 Bijvoorbeeld:
 ```js
