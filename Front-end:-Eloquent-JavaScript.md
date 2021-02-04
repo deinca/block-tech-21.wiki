@@ -204,9 +204,13 @@ dataArray.lastIndexOf(7)
 
 * Geef me een value/digit: `dataArray[1]//-> a`
 
+### Rest parameters
+
 * Geef mij alle values in de arrays terug: 
 ```js
 let dataArray = [1, 2, 3];
 let letterArray = ['a', 'b', 'c'];
-console.log([...dataArray,...letterArray]); //->  [ 1, 2, 3, 'a', 'b', 'c' ]
+
+console.log([...dataArray,...letterArray]); 
+//->  [ 1, 2, 3, 'a', 'b', 'c' ]
 ```
