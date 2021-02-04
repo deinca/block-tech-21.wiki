@@ -25,8 +25,9 @@ iCu Gaming matching app en de naam staat voor: I Challenge You. Binnen deze vers
 * De gebruiker moet de matches kunnen filteren met een drop-down knop
 * De gebruiker moet de matches kunnen sorteren op volgorde met een drop-down knop
 
-## Wireframe
-[sketch]
+## Wireframes
+![screen-1](https://github.com/deinca/block-tech-21/blob/main/assets/iCu-app-1.jpg?raw=true)
+![screen-2](https://github.com/deinca/block-tech-21/blob/main/assets/iCu-app-2.jpg?raw=true)
 
 ## Research bronnen
 * [Tinder](https://tinder.com/?lang=nl): Dit is een dating app voor 18+
