@@ -233,4 +233,7 @@ console.log([Math.max(...dataArray),...letterArray, Math.min(...dataArrayTwee), 
 -> [ 3, 'a', 'b', 'c', 7, 5 ]
 ```
 Verder kunnen we denken ook aan:
-`Math.cos()` `Math.sin()` `Math.tan()` `Math.PI` `Math.random() // dit pakt een random getal tussen 0(inclusive) en 1(exclusive)`
+`Math.cos()` `Math.sin()` `Math.tan()` `Math.PI` 
+
+`Math.random() // dit pakt een random getal tussen 0(inclusive) en 1(exclusive) en met 
+ Math.floor(Math.random() x 10) rond het cijfer naar een heel getal`
