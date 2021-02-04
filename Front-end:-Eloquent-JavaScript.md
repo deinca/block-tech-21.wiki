@@ -188,4 +188,19 @@ dataArray.lastIndexOf(7)
 * pak een aantal tussen de bepaalde index cijfers: `dataArray.slice(2, 5) //[1, 2, -3, 4, 5, 6-] //-> geeft deze values terug ['3', '4', '5', '6']`
 * roep de values aan vanaf de aangegeven index cijfer: `dataArray.slice(4)// [1, 2, 3, 4, -5, 6-] //-> ['5', '6']`
 
-* plak array values aan een bestaande array: `dataArray.concat('a', 'b', 'c') //-> ['1','2', '3', 'a', 'b', 'c']` 
+* plak array values aan een bestaande array: `dataArray.concat('a', 'b', 'c') //-> ['1','2', '3', 'a', 'b', 'c']`
+
+* Haal alle spatie, newlines, tabs, and similar characters: `dataArray.trim() // '        hola !' //->`
+
+* Voeg een aantal values aan het begin van de string: `.padStart(3, "0"); //-> 006`
+
+* Splits lange string in stukjes string: ` let zin = "ik heb lol" zin.split('') //-> 'ik' 'heb' 'lol'`
+
+* Voeg bij digit value toe in een lange string: `let zin = "ik heb lol" zin.join('e') //-> "ike hebe lole"`
+
+* Herhaal de value of string door: `dataArray.name.repeat(3) //-> deincadeincadeinca`
+
+* Tel de aantal digits/values op: `dataArray.length //-> 3`
+
+* Geef me een value/digit: `dataArray[1]//-> a`
+
