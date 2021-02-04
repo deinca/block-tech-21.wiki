@@ -178,8 +178,12 @@ dataArray.indexOf(5) // hij kijk -> [1 2 3 4 -5-] en geeft de index cijfer terug
 ```js 
 dataArray.lastIndexOf(7) 
 // hij kijk [1, 2, 3, 4, 5, 6, -7-, 8, 9, 10]<- en geeft de index cijfer terug dat is 6 
-// maar als de value [1, 5, 6, 3, -7-]<- dan geeft hij de index cijfer 4 terug
+//-> 6
+// maar als de value [1, 5, 6, 3, -7-]<- dan geeft hij de index cijfer 4 terug 
+//->4
 ```
 
 * pak een aantal tussen de bepaalde index cijfers: `dataArray.slice(2, 5) //[1, 2, -3, 4, 5, 6-] //-> geeft deze values terug ['3', '4', '5', '6']`
 * roep de values aan vanaf de aangegeven index cijfer: `dataArray.slice(4)// [1, 2, 3, 4, -5, 6-] //-> ['5', '6']`
+
+* plak array values aan een bestaande array: `dataArray.concat('a', 'b', 'c') //-> ['1','2', '3', 'a', 'b', 'c']` 
