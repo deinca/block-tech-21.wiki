@@ -214,3 +214,23 @@ let letterArray = ['a', 'b', 'c'];
 console.log([...dataArray,...letterArray]); 
 //->  [ 1, 2, 3, 'a', 'b', 'c' ]
 ```
+
+### The Math object
+
+
+Hieronder wordt de Math Object gebruikt om verschillen de methods uit te voeren zoals: 
+`Math.max()` haal de grootste getaal uit de array
+`Math.min()` haal de laagste getaal uit de array
+`Math.max()` geef mij de wortel van uit de array te halen
+
+```js
+let dataArray = [1, 2, 3];
+let dataArrayTwee = [7, 8, 9];
+let dataArrayDrie = [25, 10];
+let letterArray = ['a', 'b', 'c'];
+
+console.log([Math.max(...dataArray),...letterArray, Math.min(...dataArrayTwee), Math.sqrt(...dataArrayDrie)]);
+-> [ 3, 'a', 'b', 'c', 7, 5 ]
+```
+Verder kunnen we denken ook aan:
+`Math.cos()` `Math.sin()` `Math.tan()` `Math.PI` `Math.random() // dit pakt een random getal tussen 0(inclusive) en 1(exclusive)`
