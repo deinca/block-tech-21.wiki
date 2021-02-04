@@ -167,7 +167,7 @@ Er zijn een aantal manieren om values te veranderen zoals:
 * Remove values: `dataArray.pop // halt alleen een value op en de rest niet van de array`
 
 * Add the first value: `dataArray.unshift // voegt een value toe aan het begin van de array `
-* Remove the first value: `dataArray.shift // verwijderd en houdt de eerste value vast van de array`
+* Remove and get the first value: `dataArray.shift // verwijderd en houdt de eerste value vast van de array`
 
 * zoek de index cijfer van **links naar rechts** van de gevraagde value: 
 ```js
@@ -181,7 +181,5 @@ dataArray.lastIndexOf(7)
 // maar als de value [1, 5, 6, 3, -7-]<- dan geeft hij de index cijfer 4 terug
 ```
 
-
-
-
-
+* pak een aantal tussen de bepaalde index cijfers: `dataArray.slice(2, 5) //[1, 2, -3, 4, 5, 6-] //-> geeft deze values terug ['3', '4', '5', '6']`
+* roep de values aan vanaf de aangegeven index cijfer: `dataArray.slice(4)// [1, 2, 3, 4, -5, 6-] //-> ['5', '6']`
