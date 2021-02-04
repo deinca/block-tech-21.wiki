@@ -114,6 +114,7 @@ console.log( ditIsEenObject[0].name + ' houdt van '  + ditIsEenObject[0].events)
 console.log(ditIsEenObject[1].name + ' houdt van '  + ditIsEenObject[1].events);
 //-> loquino houdt van Fitness,Rappen,Dealen,Drinken
 ```
+
 ### Mutiability
 Objecten kunnen veranderd worden door twee manieren:
 door ze letterlijk te kopiëren in een varibel
@@ -132,8 +133,9 @@ console.log(object2.name);
  
 console.log(object3.name);
 // -> Malibu
- 
 ```
+🚨 alleenstaande `let name = 'string', 7 of || Boolean` zijn **geen** objects dus je kan ze niet veranderen zoals hierboven 🚨
+
 ### Array loops & Eigen data aanmaken
 Hieronder heb ik een lege array aangemaakt waar alle data wordt ingeladen met de functie die eronder is gemaakt. De functie geeft een aantal parameters als property namen en waardes als jaren. Binnen de functie zeg ik dat de admin functie de personen array moet pakken en met de `.push` method de namen en jaren in een object moet gaat zetten. Dit maakt het mij mogelijk dat ik buiten de functies personen met namen en aantal jaren kan administreren 😃 'Ouuyeah! I am a real NERD 🤓'. 
 Tot slot heb ik een loop `for (let/const values of array  ){}` erbij gezet, deze loop haalt de namen en jaren waardes van de personen array op console.log ze per property uit.
