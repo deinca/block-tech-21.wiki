@@ -207,6 +207,6 @@ dataArray.lastIndexOf(7)
 * Geef mij alle values in de arrays terug: 
 ```js
 let dataArray = [1, 2, 3];
-let letterArray = [a, b, c];
-dataArray…letterArray //->  [1, 2, 3, -a, b, c-]
+let letterArray = ['a', 'b', 'c'];
+console.log([...dataArray,...letterArray]); //->  [ 1, 2, 3, 'a', 'b', 'c' ]
 ```
