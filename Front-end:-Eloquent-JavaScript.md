@@ -148,6 +148,8 @@ function admin(name, age){
 admin('deinca', 15);
 admin('loquino', 10);
 
-console.log(personen);
-
+//ECMA JS  loop 
+for (const admin of personen){
+    console.log(`persoon ${admin.name} heeft ${admin.age} jaar`); //(`${hierin roep DYNAMIC VALUES op} en de rest wordt als een string weergegeven`) vergeet niet de `` te zetten. ECMA6 smart and fast coding :D!
+}
 ```
