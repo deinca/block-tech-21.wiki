@@ -156,3 +156,17 @@ for (const admin of personen){
 //-> persoon deinca heeft 15 jaar
 //-> persoon loquino heeft 10 jaar
 ```
+
+### Arraylogy (Adding and Removing)
+Waardes worden nu veranderd in values.
+Er zijn een aantal manieren om values te veranderen zoals:
+
+**METHODS**
+
+* Add values: `dataArray.push //  voegt een value toe aan de array` 
+* Remove values: `dataArray.pop // halt alleen een value op en de rest niet van de array`
+
+* Add the first value: `dataArray.unshift // voegt een value toe aan het begin van de array `
+* Remove the first value: `dataArray.shift // verwijderd en houdt de eerste value vast van de array`
+
+
