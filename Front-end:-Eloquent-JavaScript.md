@@ -169,4 +169,9 @@ Er zijn een aantal manieren om values te veranderen zoals:
 * Add the first value: `dataArray.unshift // voegt een value toe aan het begin van de array `
 * Remove the first value: `dataArray.shift // verwijderd en houdt de eerste value vast van de array`
 
+* zoek de index value van list naar rechts: `dataArray.indexOf(5) // hij kijk -> [1 2 3 4 -5-] en geeft de index cijfer terug dat is 4`
+* zoek de index value van rechts naar links: `dataArray.lastIndexOf(7) // hij kijk [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] en geeft de index cijfer terug dat is 6 maar als de value [1, 5, 6, 3, 7] dan geeft hij de index cijfer 4 terug`
+
+
+
 
