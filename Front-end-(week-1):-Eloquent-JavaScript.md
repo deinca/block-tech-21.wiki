@@ -270,14 +270,11 @@ Binnen deze file zetten de data als volgt zo erin:
   "hobbys": ["Lezen", "Muziek", "luisteren", "Trainen"],
   "man": true,
   "vrouw": false
-} // Omdat ik zelfbedachte namen voor properties heb bedacht moet ik " " gebruiken
+} 
 
-{
-  name:"deinca",
-  events: ["Lezen", "Muziek", "luisteren", "Trainen"],
-  man: true,
-  woman: false
-}
+// Alle property-namen moeten tussen dubbele aanhalingstekens worden geplaatst, 
+// en alleen eenvoudige gegevens expressies zijn toegestaan - geen functions, 
+// bindings of iets dergelijks. Opmerkingen zijn ook niet niet toegestaan in JSON.
 
 ```
 Om deze data te gebruiken in JavaScript moet je het oproepen die doe je met de volgende functions:
@@ -289,11 +286,12 @@ Om deze data te gebruiken in JavaScript moet je het oproepen die doe je met de v
 Zoals hieronder:
 
 ```js
-const jsonProperties = {id1:{naam: 'deinca', age: 13}, id2:{naam: 'loquino', age: 15}};
+const jsonProperties = {
+    object1:{name: "deinca", age: 13}, 
+    object2:{name: "loquino", age: 15}
+};
+const zetDePropertiesNamenInStrings = JSON.stringify(jsonProperties); // name -> "name"
+const geefMijDePropertyValue = JSON.parse(zetDePropertiesNamenInStrings); // {"name":-"deinca"-}
 
-const dataInsStrings = JSON.stringify(jsonProperties);
-
-const geefMijDeDataValue = JSON.parse(dataInsStrings);
-
-console.log(geefMijDeDataValue.id1.naam);
+console.log(geefMijDePropertyValue.object1.name);
 ```
