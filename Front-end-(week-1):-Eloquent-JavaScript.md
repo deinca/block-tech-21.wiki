@@ -258,3 +258,18 @@ En mocht je de Math.random gebruiken en je wilt de exacte waarde willen weten da
 
 `console.log(Math.random(Math.abs()));`
 
+### JSON (JavaScript Object Notation)
+JSON is een van de popularise serialization-format (een format waarmmee je objecten kan verzenden en ontvangen tussen computers/consoles). Binnen deze format worden alleen data verzameld dus geen functies of iets dergelijks. 
+Een JSON format maakt je zo aan file:
+`data.js`
+
+Binnen deze file zetten de data als volgt zo erin:
+```js
+{
+  "Naam": deinca,
+  "Hobbys": [Lezen, Muziek luisteren, Trainen],
+  "Man": true,
+  "Vrouw": false
+}
+
+```
