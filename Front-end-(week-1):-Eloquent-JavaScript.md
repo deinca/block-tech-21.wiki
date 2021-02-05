@@ -266,10 +266,17 @@ Een JSON format maakt je zo aan file:
 Binnen deze file zetten de data als volgt zo erin:
 ```json
 {
-  "Naam":"deinca",
-  "Hobbys": ["Lezen", "Muziek", "luisteren", "Trainen"],
-  "Man": true,
-  "Vrouw": false
+  "naam":"deinca",
+  "hobbys": ["Lezen", "Muziek", "luisteren", "Trainen"],
+  "man": true,
+  "vrouw": false
+} // Omdat ik zelfbedachte namen voor properties heb bedacht moet ik " " gebruiken
+
+{
+  name:"deinca",
+  events: ["Lezen", "Muziek", "luisteren", "Trainen"],
+  man: true,
+  woman: false
 }
 
 ```
