@@ -9,7 +9,7 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 
 ## Front End
 ### Week 1
-* [Front End (week 1): Progressive Enhancement Findings](https://github.com/deinca/block-tech-21/wiki/Front-End-(week-1)-:-Progressive-Enhancement-Findings)
+* [Front End (week 1): Progressive Enhancement Findings](https://github.com/deinca/block-tech-21/wiki/Front-end-(week-1):-Eloquent-JavaScript)
 * [Front end (week 1): Eloquent JavaScript](https://github.com/deinca/block-tech-21/wiki/Front-end-(week-1):-Eloquent-JavaScript)
 * 
 
