@@ -264,7 +264,7 @@ Een JSON format maakt je zo aan file:
 `data.js`
 
 Binnen deze file zetten de data als volgt zo erin:
-```js
+```json
 {
   "Naam": deinca,
   "Hobbys": [Lezen, Muziek luisteren, Trainen],
@@ -276,5 +276,17 @@ Binnen deze file zetten de data als volgt zo erin:
 Om deze data te gebruiken in JavaScript moet je het oproepen die doe je met de volgende functions:
 
 `JSON.stringify({...});` dit zorgt dat de property namen in JSON in **string veranderen**.
+
 `JSON.parse` dit zorgt ervoor dat de **values worden ontvangen** van de property namen die in strings zijn geworden.
-Zoals hieronder 
+
+Zoals hieronder:
+
+```js
+const jsonProperties = {id1:{naam: 'deinca', age: 13}, id2:{naam: 'loquino', age: 15}};
+
+const dataInsStrings = JSON.stringify(jsonProperties);
+
+const geefMijDeDataValue = JSON.parse(dataInsStrings);
+
+console.log(geefMijDeDataValue.id1.naam);
+```
