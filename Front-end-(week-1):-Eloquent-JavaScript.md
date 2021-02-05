@@ -265,7 +265,8 @@ JSON is een van de popularise serialization-format (een format waarmmee je objec
 Een JSON format maakt je zo aan file:
 `data.js`
 
-Binnen deze file zetten de data als volgt zo erin:
+🚨 Alle property-namen moeten tussen dubbele aanhalingstekens worden geplaatst, en alleen eenvoudige gegevens expressies zijn toegestaan - geen functions, bindings of iets dergelijks. Opmerkingen zijn ook niet niet toegestaan in JSON. 🚨 
+
 ```json
 {
   "naam":"deinca",
@@ -273,11 +274,6 @@ Binnen deze file zetten de data als volgt zo erin:
   "man": true,
   "vrouw": false
 } 
-
-// Alle property-namen moeten tussen dubbele aanhalingstekens worden geplaatst, 
-// en alleen eenvoudige gegevens expressies zijn toegestaan - geen functions, 
-// bindings of iets dergelijks. Opmerkingen zijn ook niet niet toegestaan in JSON.
-
 ```
 Om deze data te gebruiken in JavaScript moet je het oproepen die doe je met de volgende functions:
 
