@@ -235,5 +235,15 @@ console.log([Math.max(...dataArray),...letterArray, Math.min(...dataArrayTwee), 
 Verder kunnen we denken ook aan:
 `Math.cos()` `Math.sin()` `Math.tan()` `Math.PI` 
 
-`Math.random() // dit pakt een random getal tussen 0(inclusive) en 1(exclusive) en met 
- Math.floor(Math.random() x 10) rond het cijfer naar een heel getal`
+We kunnen ook een random getal nemen tussen de 0 en de 1:
+`Math.random() // dit pakt een random getal tussen 0(inclusive) en 1(exclusive) en met`
+
+**Waardes afronden**
+
+Met de volgende codes kunnen we een getal: 
+
+Afronden naar **benden** 
+`Math.floor(Math.floor(1.26883730)); // rond het cijfer naar een heel getal //-> 1`
+
+Afronden naar **boven**
+`Math.floor(Math.ceil(1.26883730)); // rond het cijfer neer een heel getal //-> 2`
