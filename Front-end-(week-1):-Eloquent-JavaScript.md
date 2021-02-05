@@ -292,4 +292,5 @@ const zetDePropertiesNamenInStrings = JSON.stringify(jsonProperties); // name ->
 const geefMijDePropertyValue = JSON.parse(zetDePropertiesNamenInStrings); // {"name":-"deinca"-}
 
 console.log(geefMijDePropertyValue.object1.name);
+// -> deinca
 ```
