@@ -217,10 +217,12 @@ console.log([...dataArray,...letterArray]);
 
 ### The Math object
 
-
 Hieronder wordt de Math Object gebruikt om verschillen de methods uit te voeren zoals: 
+
 `Math.max()` haal de grootste getaal uit de array
+
 `Math.min()` haal de laagste getaal uit de array
+
 `Math.sqrt()` geef mij de wortel van uit de array te halen
 
 ```js
@@ -238,7 +240,7 @@ Verder kunnen we denken ook aan:
 We kunnen ook een random getal nemen tussen de 0 en de 1:
 `Math.random() // dit pakt een random getal tussen 0(inclusive) en 1(exclusive) en met`
 
-**Waardes afronden**
+**Values afronden**
 
 Met de volgende codes kunnen we een getal: 
 
