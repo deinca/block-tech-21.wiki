@@ -2,11 +2,10 @@
 
 Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of niet doen zijn door gelinkt dan kunt u altijd mij een issue sturen.
 
-## Back End
+## Project Tech  
 ### Week 1
-* 
-* 
-* 
+* [Project Tech (week 1): Concept](https://github.com/deinca/block-tech-21/wiki/Project-Tech-(week-1)-:-Concept)
+* [GitHub](https://github.com/deinca/block-tech-21/wiki/GitHub-Aantekening)
 
 ## Front End
 ### Week 1
@@ -14,8 +13,6 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 * [Front end (week 1): Eloquent JavaScript](https://github.com/deinca/block-tech-21/wiki/Front-end-(week-1):-Eloquent-JavaScript)
 * 
 
-## Project Tech  
+## Back End
 ### Week 1
-* [Project Tech (week 1): Concept](https://github.com/deinca/block-tech-21/wiki/Project-Tech-(week-1)-:-Concept)
-* [GitHub](https://github.com/deinca/block-tech-21/wiki/GitHub-Aantekening)
-* 
+* [Back end lessen aantekeningen](https://github.com/deinca/block-tech-21/wiki/Back-end-lessen-aantekeningen)
