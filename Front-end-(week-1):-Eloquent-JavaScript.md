@@ -221,7 +221,7 @@ console.log([...dataArray,...letterArray]);
 Hieronder wordt de Math Object gebruikt om verschillen de methods uit te voeren zoals: 
 `Math.max()` haal de grootste getaal uit de array
 `Math.min()` haal de laagste getaal uit de array
-`Math.max()` geef mij de wortel van uit de array te halen
+`Math.sqrt()` geef mij de wortel van uit de array te halen
 
 ```js
 let dataArray = [1, 2, 3];
@@ -273,3 +273,8 @@ Binnen deze file zetten de data als volgt zo erin:
 }
 
 ```
+Om deze data te gebruiken in JavaScript moet je het oproepen die doe je met de volgende functions:
+
+`JSON.stringify({...});` dit zorgt dat de property namen in JSON in **string veranderen**.
+`JSON.parse` dit zorgt ervoor dat de **values worden ontvangen** van de property namen die in strings zijn geworden.
+Zoals hieronder 
