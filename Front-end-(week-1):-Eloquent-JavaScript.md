@@ -243,7 +243,11 @@ We kunnen ook een random getal nemen tussen de 0 en de 1:
 Met de volgende codes kunnen we een getal: 
 
 Afronden naar **benden** 
+
 `Math.floor(Math.floor(1.26883730)); // rond het cijfer naar een heel getal //-> 1`
 
 Afronden naar **boven**
+
 `Math.floor(Math.ceil(1.26883730)); // rond het cijfer neer een heel getal //-> 2`
+
+Afronden naar heet meest **dichtstbijzijnde** waarde
