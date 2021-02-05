@@ -266,10 +266,10 @@ Een JSON format maakt je zo aan file:
 Binnen deze file zetten de data als volgt zo erin:
 ```json
 {
-  Naam:"deinca",
-  Hobbys: ["Lezen", "Muziek", "luisteren", "Trainen"],
-  Man: true,
-  Vrouw: false
+  "Naam":"deinca",
+  "Hobbys": ["Lezen", "Muziek", "luisteren", "Trainen"],
+  "Man": true,
+  "Vrouw": false
 }
 
 ```
