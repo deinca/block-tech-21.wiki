@@ -248,6 +248,13 @@ Afronden naar **benden**
 
 Afronden naar **boven**
 
-`Math.floor(Math.ceil(1.26883730)); // rond het cijfer neer een heel getal //-> 2`
+`Math.floor(Math.ceil(1.26883730)); // rond het cijfer naar een heel getal //-> 2`
 
 Afronden naar heet meest **dichtstbijzijnde** waarde
+
+`console.log(Math.round(1.26883730));//  rond het cijfer naar een heel getal //-> 1 `
+
+En mocht je de Math.random gebruiken en je wilt de exacte waarde willen weten dan doe je dit door Math.abs()
+
+`console.log(Math.random(Math.abs()));`
+
