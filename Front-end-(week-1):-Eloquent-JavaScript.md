@@ -1,6 +1,14 @@
 # Week 1
 
 ## Chapter 4
+
+## Samenvatting 
+Dit hoofdstuk gaat over hoe je JavaScript Objecten kan bewerken en kan maken. Een object bestaat uit een properties en values.  Deze objecten kunnen gekopieerd worden in een aparte variabelen en de properties kunnen ook veranderd/aangepast worden in een variabel. 
+
+Daarnaast wordt er laten zien hoe je Array’s binnen en buiten een object kan gebruiken. Arrays houden values vast deze values kunnen numerieke values zijn maar ook strings zijn (strings hebben kunnen verschillende digits zijn en staant tussen dubbelle aanhallingstekens). De values worden onderscheiden met komma's en binnen de values kunnen ook objecten worden geplaatst. De values van een array kunnen veranderd/aangepast/opgeroepen/gefilterd worden met array-methods. Met de array values kunne worden berkend door de Math objects en hun JS properties te gebruiken.
+
+Verder wordt er in dit hoofdstuk de JavaScript Object Notation gepresenteerd als een van de populairste formaat is in en buiten JavaScript. Deze formaat bestaat alleen uit Javascript Objecten en er worden geen functions gebruikt of comments binnen deze objecten. Dit formaat is ook beter bekend als de JSON formaat en kan gebruikt worden via JavaScript door de objecten property namen te veranderen in strings en vervolgens te parsen met de JSON object keys.
+
 ### Datatypes
 De datatypes zitten meestal in een array deze zien er als volgt uit:
 `[1, 2, 3, 4, 5]`
