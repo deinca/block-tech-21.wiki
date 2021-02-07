@@ -302,3 +302,7 @@ const geefMijDePropertyValue = JSON.parse(zetDePropertiesNamenInStrings); // {"n
 console.log(geefMijDePropertyValue.object1.name);
 // -> deinca
 ```
+
+
+### Bron
+[Eloquent Javascript](https://eloquentjavascript.net/04_data.html)
