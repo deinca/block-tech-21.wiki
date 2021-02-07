@@ -9,6 +9,8 @@ Daarnaast wordt er laten zien hoe je Array’s binnen en buiten een object kan g
 
 Verder wordt er in dit hoofdstuk de JavaScript Object Notation gepresenteerd als een van de populairste formaat is in en buiten JavaScript. Deze formaat bestaat alleen uit Javascript Objecten en er worden geen functions gebruikt of comments binnen deze objecten. Dit formaat is ook beter bekend als de JSON formaat en kan gebruikt worden via JavaScript door de objecten property namen te veranderen in strings en vervolgens te parsen met de JSON object keys.
 
+## Aantekeningen
+
 ### Datatypes
 De datatypes zitten meestal in een array deze zien er als volgt uit:
 `[1, 2, 3, 4, 5]`
@@ -303,11 +305,15 @@ console.log(geefMijDePropertyValue.object1.name);
 // -> deinca
 ```
 
-##Chapter 13: JavaScript And The Browser
+## Chapter 13: JavaScript And The Browser
 
 
-##Chapter 14: The Document Object Model
+## Aantekeningen
 
+## Chapter 14: The Document Object Model
+
+
+## Aantekeningen
 
 
 ### Bron
