@@ -1,8 +1,8 @@
 # Week 1
 
-## Chapter 4
+## Chapter 4: Data Structures: Objects and Arrays
 
-## Samenvatting 
+##Samenvatting 
 Dit hoofdstuk gaat over hoe je JavaScript Objecten kan bewerken en kan maken. Een object bestaat uit een properties en values.  Deze objecten kunnen gekopieerd worden in een aparte variabelen en de properties kunnen ook veranderd/aangepast worden in een variabel. 
 
 Daarnaast wordt er laten zien hoe je Array’s binnen en buiten een object kan gebruiken. Arrays houden values vast deze values kunnen numerieke values zijn maar ook strings zijn (strings hebben kunnen verschillende digits zijn en staant tussen dubbelle aanhallingstekens). De values worden onderscheiden met komma's en binnen de values kunnen ook objecten worden geplaatst. De values van een array kunnen veranderd/aangepast/opgeroepen/gefilterd worden met array-methods. Met de array values kunne worden berkend door de Math objects en hun JS properties te gebruiken.
@@ -302,6 +302,12 @@ const geefMijDePropertyValue = JSON.parse(zetDePropertiesNamenInStrings); // {"n
 console.log(geefMijDePropertyValue.object1.name);
 // -> deinca
 ```
+
+##Chapter 13: JavaScript And The Browser
+
+
+##Chapter 14: The Document Object Model
+
 
 
 ### Bron
