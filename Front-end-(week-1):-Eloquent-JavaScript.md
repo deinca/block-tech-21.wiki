@@ -329,8 +329,6 @@ Deze URL worden weergegeven als webpagias in de webbrowsers. Deze paginas zijn g
 Tot slot bestonden er sinds 2003 steeds meer browsers die sneller, bugs-free en developers vriendelijk.
 
 
-## Aantekeningen
-
 ## Chapter 14: The Document Object Model
 
 
