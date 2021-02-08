@@ -307,6 +307,27 @@ console.log(geefMijDePropertyValue.object1.name);
 
 ## Chapter 13: JavaScript And The Browser
 
+Zonder Javascript had je niks aan de webbrowsers. JavaScript kan veel doen maar ook heel verwarrend werken in een browser.
+Sinds 1980 begon het netwerk via internet waar je bit naar een andere computer kon versturen en ontvangen. Deze bits worden gewisseld via het Hypertext Transfer Protocol(HTTP). Deze bits worden dan weergegeven als een onderdeel van een web content. Als er op een web browser een bepaalde content wordt gevraagd dan wordt bron locatie en versie opgevraagd. zoals hieronder
+
+`GET /index.html/HTTP/1.1. `
+
+De TCP Transmission Control Protocol zorgt ervoor dat de bits op de juiste locatie wordt overgedragen. Zo staat een computer altijd te wachten(listening) voor een (geluid) of een commando of een bit om te ontvangen. Om verschillende (geluiden) te kunnen ontvangen moet de computer verschillende nummers geven aan elke (listener). Deze nummer zijn ports. Zo kunnen computers met elkaar verbonden worden en kunnen een server en een cliënt zijn voor elkaar.
+
+Door de World Wid Web te gebruiken kunnen mensen hun computer open stellen voor de web hierdoor kunnen meerdere mensen een server en een client zijn. Elke computer kan een Uniform Resources Locator bezoeken en dingen op vragen. Deze URL bestaat uit:
+
+`http://www.deinca.eu/index.html`
+
+1. HTTP:// / HTTPS://
+
+2. Server =  (IP Adres) Domeinnaam  
+
+3. Path = Resources/locatiebestand /index.html
+
+Deze URL worden weergegeven als webpagias in de webbrowsers. Deze paginas zijn gemaakt in een Hypertext markup lenguage formaat. Een HTML document bestaat uit tags die het structuur bepalen van text links headings en paragrafen. Binnen deze document wordt een de tag script gebruikt om JavaScript in te laden. Een JavaScript kan wonderlijke dingen doen maar kan ook gebruikt worden om in de computer te hacken daarom probeert elke browser dit te stoppen door een sandbox.
+
+Tot slot bestonden er sinds 2003 steeds meer browsers die sneller, bugs-free en developers vriendelijk.
+
 
 ## Aantekeningen
 
