@@ -2,7 +2,7 @@
 ## Beschrijving 
 iCu Gaming matching app en de naam staat voor: I Challenge You. Binnen deze versie kan je aanvinken voor wat je favoriete game at this moment is. Zo kan je kiezen zoals games: Apex, Warzone, Among Us, Tekken en minecraft. Deze kan de gebruiken later veranderen.
 ## Jobstories 
-* Wanneer ik de matching app bezoek wil ik een profiel kunnen aanmaken zodat ik een willekeurige naam kan plaatsen en een voorkeuren kan kiezen.
+* Wanneer ik de matching app bezoek wil ik een profiel kunnen aanmaken zodat ik een willekeurige naam kan plaatsen en een voorkeur kan kiezen.
 * Wanneer ik de matching app gebruik wil ik mensen kunnen uitdagen door op een like(challenge) of dislike(pass) button te klikken zodat ik met een ander persoon kan matchen die hetzelfde voorkeur heeft als ik.
 * Wanneer ik een match heb met iemand anders wil ik zien met wie ik een match heb en ik wil de discord naam van hem nummer opvragen door op een een knop te drukken zodat ik later met hem via discord verder kan praten.
 * Wanneer ik de matching app gebruik wil ik matches kunnen verwijderen zodat ik een beter overzicht heb van de recente matches.
