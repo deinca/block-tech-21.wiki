@@ -331,8 +331,60 @@ Tot slot bestonden er sinds 2003 steeds meer browsers die sneller, bugs-free en 
 
 ## Chapter 14: The Document Object Model
 
+Zodra de browser de webpagina wordt weergegeven dan zien we wij content die gestructureerd is door HTML en wordt bedient met JavaScript. In dit hoofdstuk wordt de Document Object Model gepresenteerd. Binnen de DOM vind je tags deze bepalen in welk gedeelte op block je in bevindt. Met JavaScript global binding object `document` kunnen we het hele HTML document manipuleren met de `documentElement`. Deze DOM tree structuur bestaan uit parents (nodes) en children (nodes). Elke dom node heeft een `nodeType` en elke children node zit in een array. Met JavaScript kan je node manipuleren door de volgende commando's te gebruiken:
 
-## Aantekeningen
+`parentNode, childenode | firstChild, lastChild | previousChild, nextChild | children`
+
+Met de JavaScript kunnen wij methodes gebruiken waarmee je een specifieke single node kan oproepen dit kan met een de:
+
+* TAG `document.body.getElementsByTagName(“ ”)`,
+
+* ID: `document.getElementById(“”)`,
+
+* CLASS:`document.getElementsByClassName(“”)`.
+
+Om nodes te veranderen, te verplaatsen of te vervangen kan je de volgende methodes gebruiken:
+
+`document.body.appendChild(“”) // deze method zet de node child op het onderste plek`
+
+`document.body.insertBefore(“”)`
+
+`document.body.replaceChild(“”)`
+
+Om een nodes aan te maken kunnen gebruik maken van de volgende methodes:
+
+* document.createTextNode()
+
+* document.createElement()
+
+Als we een object hebben met data erin willen veranderen in een array dan doen we dat met de onderstaande code:
+
+```js
+let arrayish = {0: "one", 1: "two", length: 2};
+let array = Array.from(arrayish);
+console.log(array.map(s => s.toUpperCase()));
+// → ["ONE", "TWO"] 
+
+```
+
+Binnen de DOM kunnen we ook een zelfgemaakte attribute make, zo een attribute roep je op met `getAttribute` en `setAtrribute` zoals hieronder: 
+
+```html
+
+<a data-dit-is-mijn-attribute=”mijnNode”> </a>
+
+``` 
+
+In de DOM zitten ook block en inline elementen deze hebben een bepaalde hoogte en breedte wat bepaald hoe de layout van een bepaalde content eruit ziet. Deze informatie kunnen wij in pixel met de volgende methods opvragen: 
+
+`.clientWidth` en `.clientHeight`. Met de `.offsetHeight` kunnen het totale height opvragen van de content. Als wij de DOM aan het bewerken zijn met JavaScript moeten we onthouden dat de snelheid van de procedure sneller of langzamer kan zijn.
+
+Met de `style:”background-color: balck;”` kunnen wij de style veranderen van een inline of een block element.
+
+Het beste wat je moet gebruiken om de DOM te stylen is om een Cascacing Style Sheets aan te maken. Dit is een set van regels/codes zit binnen de node tag `<style>` . Zo kan je in deze node kan tags, Id en .classes aanroepen en bewerken. 
+
+Je kan node en tag elementen selecteren door de `querySelector("h1") || querySelectorAll("h1") ` te gebruiken.
+Om dingen te kunnen animeren via een javascript functie dan kunnen we het beste de `requestAnimationFrame()` function gebruiken.
 
 
 ### Bron
