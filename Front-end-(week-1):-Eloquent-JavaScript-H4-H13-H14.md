@@ -1,9 +1,9 @@
 # Week 1
 **Samenvattingen**
 
-* [Chapter 4](https://github.com/deinca/block-tech-21/wiki/Front-end-(week-1):-Eloquent-JavaScript-H4-H13-H14#chapter-4-data-structures-objects-and-arrays)
-* [Chapter 13](https://github.com/deinca/block-tech-21/wiki/Front-end-(week-1):-Eloquent-JavaScript-H4-H13-H14#chapter-13-javascript-and-the-browser)
-* [Chapter 14](https://github.com/deinca/block-tech-21/wiki/Front-end-(week-1):-Eloquent-JavaScript-H4-H13-H14#chapter-14-the-document-object-model)
+* [Chapter 4: Data Structures: Objects and Arrays](https://github.com/deinca/block-tech-21/wiki/Front-end-(week-1):-Eloquent-JavaScript-H4-H13-H14#chapter-4-data-structures-objects-and-arrays)
+* [Chapter 13: JavaScript And The Browser](https://github.com/deinca/block-tech-21/wiki/Front-end-(week-1):-Eloquent-JavaScript-H4-H13-H14#chapter-13-javascript-and-the-browser)
+* [Chapter 14: The Document Object Model](https://github.com/deinca/block-tech-21/wiki/Front-end-(week-1):-Eloquent-JavaScript-H4-H13-H14#chapter-14-the-document-object-model)
 
 ## Chapter 4: Data Structures: Objects and Arrays
 
