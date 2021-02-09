@@ -1,8 +1,14 @@
 # Week 1
+**Samenvattingen**
+
+* [Chapter 4](https://github.com/deinca/block-tech-21/wiki/Front-end-(week-1):-Eloquent-JavaScript-H4-H13-H14#chapter-4-data-structures-objects-and-arrays)
+* [Chapter 13](https://github.com/deinca/block-tech-21/wiki/Front-end-(week-1):-Eloquent-JavaScript-H4-H13-H14#chapter-13-javascript-and-the-browser)
+* [Chapter 14](https://github.com/deinca/block-tech-21/wiki/Front-end-(week-1):-Eloquent-JavaScript-H4-H13-H14#chapter-14-the-document-object-model)
 
 ## Chapter 4: Data Structures: Objects and Arrays
 
-##Samenvatting 
+### Samenvatting 
+
 Dit hoofdstuk gaat over hoe je JavaScript Objecten kan bewerken en kan maken. Een object bestaat uit een properties en values.  Deze objecten kunnen gekopieerd worden in een aparte variabelen en de properties kunnen ook veranderd/aangepast worden in een variabel. 
 
 Daarnaast wordt er laten zien hoe je Array’s binnen en buiten een object kan gebruiken. Arrays houden values vast deze values kunnen numerieke values zijn maar ook strings zijn (strings hebben kunnen verschillende digits zijn en staant tussen dubbelle aanhallingstekens). De values worden onderscheiden met komma's en binnen de values kunnen ook objecten worden geplaatst. De values van een array kunnen veranderd/aangepast/opgeroepen/gefilterd worden met array-methods. Met de array values kunne worden berkend door de Math objects en hun JS properties te gebruiken.
@@ -307,6 +313,8 @@ console.log(geefMijDePropertyValue.object1.name);
 
 ## Chapter 13: JavaScript And The Browser
 
+### Samenvatting 
+
 Zonder Javascript had je niks aan de webbrowsers. JavaScript kan veel doen maar ook heel verwarrend werken in een browser.
 Sinds 1980 begon het netwerk via internet waar je bit naar een andere computer kon versturen en ontvangen. Deze bits worden gewisseld via het Hypertext Transfer Protocol(HTTP). Deze bits worden dan weergegeven als een onderdeel van een web content. Als er op een web browser een bepaalde content wordt gevraagd dan wordt bron locatie en versie opgevraagd. zoals hieronder
 
@@ -330,6 +338,8 @@ Tot slot bestonden er sinds 2003 steeds meer browsers die sneller, bugs-free en 
 
 
 ## Chapter 14: The Document Object Model
+
+### Samenvatting 
 
 Zodra de browser de webpagina wordt weergegeven dan zien we wij content die gestructureerd is door HTML en wordt bedient met JavaScript. In dit hoofdstuk wordt de Document Object Model gepresenteerd. Binnen de DOM vind je tags deze bepalen in welk gedeelte op block je in bevindt. Met JavaScript global binding object `document` kunnen we het hele HTML document manipuleren met de `documentElement`. Deze DOM tree structuur bestaan uit parents (nodes) en children (nodes). Elke dom node heeft een `nodeType` en elke children node zit in een array. Met JavaScript kan je node manipuleren door de volgende commando's te gebruiken:
 
