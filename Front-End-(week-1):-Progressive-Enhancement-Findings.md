@@ -16,6 +16,14 @@ De tweede laag is gericht op een gebruiksvriendelijke presentatie van een websit
 
 Bij deze laag wordt er JS gebruikt om de enhancement te verbeteren door aan de eindgebruiker de mogelijkheid te geven dat ze een bepaalde functionaliteit kunnen uitvoeren die hun ervaring verbeterd (door de interactie te versimpelen of dynamisch te maken). Dit is puur gemaakt voor een eindgebruiker die geen beperkingen heeft, zo kunnen andere gebruiker de javascript uitzetten en gebruiken maken van de platte HTML. 
 
+**Voorbeeld**
+
+Hieronder heb ik een paar bronnen gevonden waar je kan zien hoe je een component voor een website Progressive Enhancement maakt:
+
+1. [Progressive Enhancement: HTML](https://www.youtube.com/watch?v=INZto6rlSeM&list=PL_j4YSUyttr0m7xnkR5NhKYsDzOs-kTpq&index=4)
+2. [Progressive Enhancement: CSS](https://www.youtube.com/watch?v=BAA0Q-Ig2qQ&list=PL_j4YSUyttr0m7xnkR5NhKYsDzOs-kTpq&index=5)
+3. [Progressive Enhancement: JS](https://www.youtube.com/watch?v=VKOO9Pcv838&list=PL_j4YSUyttr0m7xnkR5NhKYsDzOs-kTpq&index=3)
+4. [Progressive Enhancement: Accessibility Testing](https://www.youtube.com/watch?v=TswTwto1aqk&list=PL_j4YSUyttr0m7xnkR5NhKYsDzOs-kTpq&index=6)
 
 
 ### Bronnen
