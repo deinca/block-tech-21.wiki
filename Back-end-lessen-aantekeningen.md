@@ -10,3 +10,6 @@ Npm init -y = hiermee maak je een json file aan ( JSON NPM )
 node install express
 In de script kan je een aantal dingen toevoegen:
 start: “node index.js”
+
+# LAB 2
+
