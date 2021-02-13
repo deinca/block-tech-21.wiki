@@ -12,6 +12,13 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 * [Front End (week 1): Progressive Enhancement Findings](https://github.com/deinca/block-tech-21/wiki/Front-End-(week-1):-Progressive-Enhancement-Findings)
 * [Front end (week 1): Eloquent JavaScript](https://github.com/deinca/block-tech-21/wiki/Front-end-(week-1):-Eloquent-JavaScript-H4-H13-H14)
 
+### Week 2
+* [Front End (week 2): Eloquent JavaScript 
+
 ## Back End
 ### Week 1
 * [Back end lessen aantekeningen](https://github.com/deinca/block-tech-21/wiki/Back-end-lessen-aantekeningen)
+
+### Week 2
+* Rout en routes serveren
+* Templating
