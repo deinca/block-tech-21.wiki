@@ -13,3 +13,13 @@ Hieronder heb ik een paar bronnen die mij gaan of hebben geholpen om de templati
 * [pug attributes](https://pugjs.org/language/attributes.html)
 
 * [pug getting started](https://pugjs.org/api/getting-started.html)
+
+**video tuto's**
+
+* [pug includes](https://www.youtube.com/watch?v=iPlNKxfGUtw)
+* [pug conditionals](https://www.youtube.com/watch?v=oWQFsILkVag)
+* [pug mixing](https://www.youtube.com/watch?v=muZUf0k_bHw)
+
+* [pug if else](https://www.youtube.com/watch?v=oWQFsILkVag)
+
+* [playlist of pug totu's](https://www.youtube.com/watch?v=AY99ODBchIA&list=PLVvjrrRCBy2JbOPP2JXfCtADABI1QHzWg&index=1)
