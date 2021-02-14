@@ -33,6 +33,7 @@ iCu Gaming matching app en de naam staat voor: I Challenge You. Binnen deze vers
 * **Wanneer** ik de matching app bezoek **wil ik** een profiel kunnen aanmaken **zodat ik** een willekeurige naam kan plaatsen en een voorkeur kan kiezen, bewerken of verwijderen.
 
 **URL's waar ik mij op wil gaan focust **
+
 * De gebruiker moet een willekeurige naam kunnen invoeren
 * De gebruiker moet een game kunnen kiezen door een radio button
 * De gebruiker moet worden gevraagd of hij zijn discord naam kan invoeren in een tekstbalk.
