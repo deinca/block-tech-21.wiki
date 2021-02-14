@@ -20,5 +20,5 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 * [Back end lessen aantekeningen](https://github.com/deinca/block-tech-21/wiki/Back-end-lessen-aantekeningen)
 
 ### Week 2
-* Rout en routes serveren
-* Templating
+* [Rout en routes serveren](https://github.com/deinca/block-tech-21/wiki/Back-end-(Week-2):-Rout-en-routes-serveren)
+* [Templating](https://github.com/deinca/block-tech-21/wiki/Back-end-(Week-2):-Templating)
