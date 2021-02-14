@@ -14,7 +14,7 @@ iCu Gaming matching app en de naam staat voor: I Challenge You. Binnen deze vers
 * Wanneer ik de matching app gebruik en ik ben mijn matches aan het bekijken wil ik gebruik maken van een filter knop drukken zodat de matches kan filteren op bepaalde bepaalde voorkeuren.
 * Wanneer ik de matching app gebruik en ik ben mijn matches aan het bekijken wil ik een sorteer knop drukken zodat ik de matches kan sorteren op recente/oude matches of op alfabetische volgorde.
 
-## User Requirement List
+### User Requirement List
 * De gebruiker moet een willekeurige naam kunnen invoeren
 * De gebruiker moet een foto kunnen uploaden
 * De gebruiker moet een game kunnen kiezen door een radio button
