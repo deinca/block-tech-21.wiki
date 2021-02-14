@@ -6,10 +6,14 @@ Hieronder heb ik een paar belangrijke bronnen erbij gezet met informatie over ro
 
 Hier wordt er in 13 minuten verteld hoe je met Routers moet omgaan binnen express
 
+
 * [What is Express JS middleware and how does it work?](https://www.youtube.com/watch?v=AZDTM0DiLG8)
 
 Dit video is handig om achter te komen wat een middlewares eigenlijk betekend en hoe je ze kan gebruiken.
 
+
 * [How to Include Static Images in Express JS](https://www.youtube.com/watch?v=CUQAt1xfUWI)
 
 Met deze video wordt laten zien hoe je de static files kan oproepen in express
+
+* [Serving static files in Express](https://expressjs.com/en/starter/static-files.html)
