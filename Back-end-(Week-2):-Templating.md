@@ -1,3 +1,9 @@
+Binnen block-tech heb ik gekozen om de template engine PUG  te gebruiken omdat het voor mij fijner werkt als ik niet zoveel code-tekens hoeft te typen. Bovendien is de documentatie prettig te volgen want naast dat de pagina's simpel zijn uitgelegd wordt er ook voorbeelden erbij gegeven zodat je sneller begrijpt wat je aan het doen bent met de PUG functies. Bovendien heb ik bij het werken met pug wat toturials gevonden op YouTube gevonden, wat het voor mij nog makkelijker maakte om PUG te gebruiken en te begrijpen.
+
+Ook werd ik door de express documentatie beinvloed om deze keuze te maken. Neemt niet weg dat ik wel heb gekeken naar de aanbevolen template egines zoals EJS en Handlebars maar ik vond die wat lastiger te lezen. Ik had liever ze allemaal willen uit proberen maar dat doe ik wel een ander keer in mijn leven. Voor dit project wil mijn tijd besteden aan een van de meest gebruikte template egine genaamd PUG.
+
+
+
 Hieronder heb ik een paar bronnen die mij gaan of hebben geholpen om de templating toe te passen in mijn matching app:
 
 **Bronnen**
@@ -23,3 +29,5 @@ Hieronder heb ik een paar bronnen die mij gaan of hebben geholpen om de templati
 * [pug if else](https://www.youtube.com/watch?v=oWQFsILkVag)
 
 * [playlist of pug totu's](https://www.youtube.com/watch?v=AY99ODBchIA&list=PLVvjrrRCBy2JbOPP2JXfCtADABI1QHzWg&index=1)
+
+## Waarom koos ik voor PUG
