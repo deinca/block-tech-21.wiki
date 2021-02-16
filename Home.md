@@ -14,7 +14,7 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 
 ### Week 2
 * [Front End (week 2): Eloquent JavaScript](#) 
-* [HTML Syntax research](https://github.com/deinca/block-tech-21/wiki/Syntax-HTML)
+* [HTML Syntax & Semantics research](https://github.com/deinca/block-tech-21/wiki/HTML-Syntax-&-Semantics-research)
 
 ## Back End
 ### Week 1
