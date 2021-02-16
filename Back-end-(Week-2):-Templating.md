@@ -31,5 +31,3 @@ Hieronder heb ik een paar bronnen die mij gaan of hebben geholpen om de templati
 * [pug if else](https://www.youtube.com/watch?v=oWQFsILkVag)
 
 * [playlist of pug totu's](https://www.youtube.com/watch?v=AY99ODBchIA&list=PLVvjrrRCBy2JbOPP2JXfCtADABI1QHzWg&index=1)
-
-## Waarom koos ik voor PUG
