@@ -13,7 +13,7 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 * [Front end (week 1): Eloquent JavaScript](https://github.com/deinca/block-tech-21/wiki/Front-end-(week-1):-Eloquent-JavaScript-H4-H13-H14)
 
 ### Week 2
-* [Front End (week 2): Eloquent JavaScript](#) 
+* [Front End (week 2): Eloquent JavaScript](https://github.com/deinca/block-tech-21/wiki/Front-End-(week-2):-Eloquent-JavaScript) 
 * [HTML Syntax & Semantics research](https://github.com/deinca/block-tech-21/wiki/HTML-Syntax-&-Semantics-research)
 
 ## Back End
