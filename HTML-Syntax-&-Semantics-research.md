@@ -14,8 +14,16 @@ Bronnen dit ik heb gebruikt om een formulier semantisch en progressive enhanceme
 * [form tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form)
 * [HTML Form Attributes](https://www.w3schools.com/html/html_forms_attributes.asp)
 
+Meer over Form en input zoals afbeeldingen voorbeelden
+* [How to make a simple image upload using Javascript/HTML](https://stackoverflow.com/questions/22087076/how-to-make-a-simple-image-upload-using-javascript-html)
+* [Cancel event on input type=“file”](https://stackoverflow.com/questions/34855400/cancel-event-on-input-type-file)
+* [Using files from web applications](https://developer.mozilla.org/en-US/docs/Web/API/File/Using_files_from_web_applications)
+* [input type="reset"](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/reset)
+
+
 **YouTube videos**
 
 * [JavaScript Form Validation](https://www.youtube.com/watch?v=In0nB0ABaUk)
 * [Learn HTML Forms In 25 Minutes](https://www.youtube.com/watch?v=fNcJuPIZ2WE)
 * [HTML Forms and JavaScript](https://www.youtube.com/watch?v=ikR9DsGMUMc)
+* [The "submit" event on forms in JavaScript](https://www.youtube.com/watch?v=I_fVO_NzT2g)
