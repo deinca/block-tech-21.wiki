@@ -25,3 +25,10 @@ Zo heb ik in de deerde schets al wat conditionals toegevoegd voor als ik code ga
 Tot slot ben ik even verder gaan nadenken en gekeken of het bewerken van een profiel pagina wat dynamischer kan worden gemaakt met onderstaande schets.
 
 ![Feature_-_Profiel_pagina_lay-out_en_functie_1.4_.pn](https://github.com/deinca/block-tech-21/blob/main/assets/codeplan%20schetsen/Feature_-_Profiel_pagina_lay-out_en_functie_1.4_.png?raw=true)
+
+### Tools
+* [whimsical](https://whimsical.com/)
+* [excalidraw](https://excalidraw.com/)
+
+### Bronnen
+* [50 User profile page — Design Inspiration](https://medium.muz.li/50-user-profile-page-design-inspiration-5c45aeeda400)
