@@ -21,3 +21,39 @@ Tot slot is het belangrijk om te weten dat je `setTimeout()` en `clearTimeout()`
 
 ## Chapter 18: HTTP and Forms
 ### Samenvatting
+Wanneer er een URL wordt bezoekt via de browser dan gebeurt er de volgende:
+de browser
+browser kijkt of de adres bestaat en is aangesloten aan server
+maakt hij contact met een TCP connectie met een http port
+als de server bestaat wordt wordt de browser en de server verbonden
+de server
+de server ontvangt de request
+de server zendt een response met de verbindings-info als `HEAD` en de HTML document als`BODY`
+Zo wordt er GET resources(file) method gebruikt, naast deze methode heb je ook:
+`POST`:  verstuurd informatie terug aan de cliënt.
+`PUT`:  maar een update door een bestand de vervangen of aan te maken.
+`DELET` :  is een request om een bepaalde data te verwijderen  en kan zijn dat de server het weigeren.
+Binnen de HEAD worden de volgende gegeven doorgegeven aan de client:
+Versie, status 200> ok 400> fout 500>error, grote bestand, type bestand  en datum.
+Bij formulieren gebruik je de `POST` method.
+Met de `Fetch` functie geeft je een `promise` met de specifieke informatie die je aan de server hebt aangevraagd.
+De browser kan on beschermen voor script dat wordt opgevraagd naar een andere domain. Dit wordt weergegeven in `HEAD`.
+De HTTP kan ook bepaalde bewaren in de client dit heet caching resources.
+HTTPS is een manier om je domain adres te  certificeren zodat er geen misbruik kan worden gemaakt van jouw domeinnaam. 
+De meeste gebruikte attributes binnen een input form volgens EJS zijn:
+`text` - `password` - `checkbox` - `file` - `radio`
+
+en de meest gebruikte form tags zijn : 
+`<textarea>`  `<select>`
+Binnen de een form kan er een focus en een blur toegepast worden.
+Alle formuliervelden kunnen worden uitgeschakeld worden met de attributen `disabled`
+Door de fomulier velden een naam te geven kan je ze laten gebruiken als een array met nummer en namen.
+`<input type="text" name="name"><br>`
+Bij een formulier submit kan je een event `preventDefault()`function toepassen als je een input veld wilt opslaan dit kan gebruiksvriendelijk zijn voor de eindgebruiker.
+Binnen een textveld kan je de cursor (Type indicator) van plaats veranderen door de volgende properties: `selectionStart ` `selectionStart `
+Je kan een input zetten binnen een label.
+Binnen een select formulier veld kan je meerderen kiezen door multipele te gebruiken.
+Met een attribute `<input type="file">` 
+Je kan in de browser gebruik maken van de gelimiteerde localStorage object, dit maakt het mogelijk dat je mogelijke functies blijft draaien als je iets anders aan het doen ben binnen de ruimte of een formulier.
+Naast de `localStorage` heb je de `sectionStorage`
+
