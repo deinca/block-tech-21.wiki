@@ -17,6 +17,9 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 * [Front End: Codeplan](https://github.com/deinca/block-tech-21/wiki/Front-end:-Codeplan) 
 * [HTML Syntax & Semantics research](https://github.com/deinca/block-tech-21/wiki/HTML-Syntax-&-Semantics-research)
 
+### Week 3
+* [Front End: (week 3) Eloquent JavaScript](#)
+
 ## Back End
 ### Week 1
 * [Back end lessen aantekeningen](https://github.com/deinca/block-tech-21/wiki/Back-end-lessen-aantekeningen)
