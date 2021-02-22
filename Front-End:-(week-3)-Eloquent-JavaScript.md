@@ -18,3 +18,6 @@ Er is ook een High-Order function `some` method dat een een tester nodig heeft o
 De for/of loop is gemaakt om problemen te vermijden van de UTF-16, dit zijn characters die meer dan twee units nodig hebben, zoals de emoji. (Met kunnen we de code opvragen van een emoji character`codePointAt(0)`.)
 
 Tot slot als wij de aantal willen weten wat van bepaalde groepen in een data kunnen gebruik maken van de `countBy(items, groupName){}`.
+
+#### Bronnen
+Programming with Mosh. (2018). JavaScript Array Reduce [YouTube Video]. In YouTube. [https://www.youtube.com/watch?v=g1C40tDP0Bk](https://www.youtube.com/watch?v=g1C40tDP0Bk)
