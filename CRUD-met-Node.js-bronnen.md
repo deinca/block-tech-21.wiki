@@ -13,3 +13,7 @@ Hieronder heb ik de bronnen gezet die mij hebben geholpen om data te kunnen post
 
 * [Node.js Crash Course Tutorial #10 - Get, Post & Delete Requests](https://www.youtube.com/watch?v=VVGgacjzc2Y)
 * [Node.js Crash Course Tutorial #11 - Express Router & MVC](https://www.youtube.com/watch?v=zW_tZR0Ir3Q)
+
+### CRUD bronne
+De onderstaande artikel van freecodeAcademy hebben mij geholpen om beter te begrijpen hoe je met de CRUD methode kan gaan werken.
+* [FCC CRUD](https://www.freecodecamp.org/news/building-a-crud-application-with-express-and-mongodb-part-2-11d421bb0215/)
