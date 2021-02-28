@@ -17,3 +17,6 @@ Hieronder heb ik de bronnen gezet die mij hebben geholpen om data te kunnen post
 ### CRUD bronne
 De onderstaande artikel van freecodeAcademy hebben mij geholpen om beter te begrijpen hoe je met de CRUD methode kan gaan werken.
 * [FCC CRUD](https://www.freecodecamp.org/news/building-a-crud-application-with-express-and-mongodb-part-2-11d421bb0215/)
+
+Voor click event heb ik in mijn code een zelf gemaakte attribute gemaakt `data-id`
+* [MDN data-*](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/data-*)
