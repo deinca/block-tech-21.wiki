@@ -8,11 +8,14 @@ Hieronder vind je de bronnen die ik heb gebruikt om de CRUD methodes to te passe
 
 Deze bronnen hebben mij geholpen om met `multer` te werken.
 
-### Werken met routes
+### Werken met CRUD
 Hieronder heb ik de bronnen gezet die mij hebben geholpen om data te kunnen posten, deleten en updaten.
 
 * [Node.js Crash Course Tutorial #10 - Get, Post & Delete Requests](https://www.youtube.com/watch?v=VVGgacjzc2Y)
 * [Node.js Crash Course Tutorial #11 - Express Router & MVC](https://www.youtube.com/watch?v=zW_tZR0Ir3Q)
+
+### Werken met Routes handlers
+* [Node.js Crash Course Tutorial #11 - Express Router & MVC](https://www.youtube.com/watch?v=zW_tZR0Ir3Q&t=1187s)
 
 ### CRUD bronne
 De onderstaande artikel van freecodeAcademy hebben mij geholpen om beter te begrijpen hoe je met de CRUD methode kan gaan werken.
