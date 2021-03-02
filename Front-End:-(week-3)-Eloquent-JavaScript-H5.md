@@ -1,3 +1,5 @@
+## Higher-Order Functions
+
 **Abstractions vocabulary** verbergt en geeft ons de mogelijkheid om over problemen in een abstracte en hogere level te praten en te interpreteren. Dus niet concreet en gedetailleerd maar kort abstracte en krachtige woorden gebruiken. 
 In code is dit wat abstracter maar je kan de voorbeeld hieronder nemen:
 Wij willen een array met string van 5 units, hiervoor gebruiken een we een repeat function met daarin een arrow function die de strings vijf maal gaat aanmaken en in de array stopt.
