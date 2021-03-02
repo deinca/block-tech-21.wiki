@@ -1,4 +1,4 @@
-Voor het **deploy** van mijn applicatie wil ik gebruik maken van Heroku omdat ik niet een applicatie heb die ik commercieel maar ook niet officieel wil en ga lanceren. Hiervoor heb ik een aantal bronnen gezocht en bezocht om mij hierop weg te helpen.
+Voor het **deploy** van mijn applicatie wil ik gebruik maken van Heroku omdat ik niet een applicatie heb die ik commercieel maar ook niet officieel (international) wil en ga lanceren. Hiervoor heb ik een aantal bronnen gezocht en bezocht om mij hierop weg te helpen.
 
 **Deploy App with Heroku in Spanish**
 
