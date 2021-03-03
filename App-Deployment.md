@@ -40,14 +40,16 @@ Ik kwam de volgende dag achter dat ik er connecties errors waren via mijn app hi
 
 * [H13 - Connection closed without response](https://devcenter.heroku.com/articles/error-codes#h13-connection-closed-without-response)
 
-### Updating error fixing
+### Fixing updating error
 Ook kwam ik er achter dat ik een findAndModify parameter moest zetten bij de conection object in mijn index.js.
 Dit heb ik opgelost door dit toe te voegen:
 mongoose.connect(uri, { `useFindAndModify: false `}); 
 * [Deprecation Warnings: findAndModify()](https://mongoosejs.com/docs/deprecations.html#findandmodify)
 
-### Uploading file middleware for mongoDb multer node.js
-[How to upload/store images in MongoDB using Node.js, Express & Multer](https://bezkoder.com/node-js-upload-store-images-mongodb/#Create_middleware_for_uploading_038_storing_image)
+### Fixing uploading file middleware for mongoDb multer node.js
+* [How to upload/store images in MongoDB using Node.js, Express & Multer](https://bezkoder.com/node-js-upload-store-images-mongodb/#Create_middleware_for_uploading_038_storing_image)
+
+* [Heroku file upload](https://stackoverflow.com/questions/43336112/heroku-file-upload#:~:text=1%20Answer&text=Heroku's%20%22ephemeral%20filestystem%22%20is%20due,app%20restarts%20and%20multiple%20dynos.)
 
 ## In het kort
 Het is belangrijk dat je kijkt naar:
