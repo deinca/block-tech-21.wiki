@@ -13,15 +13,15 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 ## Front End
 ### Week 1
 * [Front End (week 1): Progressive Enhancement Findings](https://github.com/deinca/block-tech-21/wiki/Front-End-(week-1):-Progressive-Enhancement-Findings)
-* [Front end (week 1): Eloquent JavaScript](https://github.com/deinca/block-tech-21/wiki/Front-end-(week-1):-Eloquent-JavaScript-H4-H13-H14)
+* [Front end (week 1): Eloquent JavaScript | H4 & H13 & H14](https://github.com/deinca/block-tech-21/wiki/Front-end-(week-1):-Eloquent-JavaScript-H4-H13-H14)
 
 ### Week 2
-* [Front End (week 2): Eloquent JavaScript](https://github.com/deinca/block-tech-21/wiki/Front-End-(week-2):-Eloquent-JavaScript)
+* [Front End (week 2): Eloquent JavaScript | H15 & H18](https://github.com/deinca/block-tech-21/wiki/Front-End-(week-2):-Eloquent-JavaScript-H15-&-H18)
 * [Front End: Codeplan](https://github.com/deinca/block-tech-21/wiki/Front-end:-Codeplan) 
 * [HTML Syntax & Semantics research](https://github.com/deinca/block-tech-21/wiki/HTML-Syntax-&-Semantics-research)
 
 ### Week 3
-* [Front End: (week 3) Eloquent JavaScript](https://github.com/deinca/block-tech-21/wiki/Front-End:-(week-3)-Eloquent-JavaScript)
+* [Front End: (week 3) Eloquent JavaScript | H5](https://github.com/deinca/block-tech-21/wiki/Front-End:-(week-3)-Eloquent-JavaScript)
 
 ## Back End
 ### Week 1
