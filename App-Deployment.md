@@ -1,6 +1,29 @@
 Voor het **deploy** van mijn applicatie wil ik gebruik maken van Heroku omdat ik niet een applicatie heb die ik commercieel maar ook niet officieel (international) wil en ga lanceren. Hiervoor heb ik een aantal bronnen gezocht en bezocht om mij hierop gaande weg te helpen.
 
+## Heroku documentation bronnen
+* [The Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli)
 **Deploy App with Heroku in Spanish**
 
 Deze bron heeft mij geholpen om mijn app te kunnen deploying in heroku
 * [Node, Express y MongoDB Deployment a Heroku y MongoDB Atlas](https://www.youtube.com/watch?v=dr-vDIOw2As)
+Met deze tutorial kon ik ver komen en alles goed begrijpen en te weten gekomen dat ik de `.env` variabelen heel specifiek moet instellen via heroku of de heroku CLI.
+
+Maar er kwam een error H10 😠 🤯 ...
+
+Hierdoor heeft het mij 7 uur gekost om dit **stapje** werkend te krijgen via heroku... ik heb daarom de volgende bronnen verzameld als legacy mocht er ooit iemand in de knoop komen kan ik deze heilige bronnen hierin delen omdat ze handig om te weten waarom het fout ging.
+
+### Fixing error H10 on heroku
+
+👍 Bronnen die **heel nuttig** waren 
+**Procfile setting** (Allemaal Engels)
+* [Deploy Node.JS Apps to Heroku](https://www.youtube.com/watch?v=AZNFox2CvBk)
+* [Causes of Heroku H10-App Crashed Error And How To Solve Them | Top 3 error newbies always have](https://www.youtube.com/watch?v=68iCwSmSIvA)
+* [Deploy your first App with Heroku and Node.js](https://www.youtube.com/watch?v=MxfxiR8TVNU&t=223s)
+
+👎 Bronnen die wat minder relevant waren voor mij maar mij wel voor inspiratie hielp om verder te zoeken op bepaalde termen
+
+* [Causes of Heroku H10-App Crashed Error And How To Solve Them](https://dev.to/lawrence_eagles/causes-of-heroku-h10-app-crashed-error-and-how-to-solve-them-3jnl#:~:text=This%20error%20is%20thrown%20in,App%20crashed%20error%20code%20message.)
+
+* [Preparing a Codebase for Heroku Deployment](https://devcenter.heroku.com/articles/preparing-a-codebase-for-heroku-deployment)
+niet veel aan de doc gehad van heroku zelf... maar goed..
+* [https://devcenter.heroku.com/articles/error-codes#h10-app-crashed](https://devcenter.heroku.com/articles/error-codes#h10-app-crashed)
