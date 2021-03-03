@@ -21,13 +21,15 @@ Hierdoor heeft het mij 7 uur gekost om dit **stapje** werkend te krijgen via her
 * [Deploy your first App with Heroku and Node.js](https://www.youtube.com/watch?v=MxfxiR8TVNU&t=223s)
 
 ### Fixing error H13 on heroku
-*[TUTORIAL: Configuring Your IP Whitelist in MongoDB Atlas](https://www.youtube.com/watch?v=leNNivaQbDY)
+* [TUTORIAL: Configuring Your IP Whitelist in MongoDB Atlas](https://www.youtube.com/watch?v=leNNivaQbDY)
 
-*[Mongoose Connections](https://mongoosejs.com/docs/connections.html)
+* [Mongoose Connections](https://mongoosejs.com/docs/connections.html)
 
-*[H13 issue github](https://github.com/Automattic/mongoose/issues/9732)
+* [H13 issue github](https://github.com/Automattic/mongoose/issues/9732)
 
-*[H13 - Connection closed without response](https://devcenter.heroku.com/articles/error-codes#h13-connection-closed-without-response)
+* [H13 - Connection closed without response](https://devcenter.heroku.com/articles/error-codes#h13-connection-closed-without-response)
+
+* [Deprecation Warnings: findAndModify()](https://mongoosejs.com/docs/deprecations.html#findandmodify)
 
 👎 Bronnen die wat minder relevant waren voor mij maar mij wel voor inspiratie hielp om verder te zoeken op bepaalde termen
 
