@@ -11,6 +11,10 @@ Na te hebben gekeken naar deze review heb ik de keuze gemaakt dat ik later in bl
 
 Om dit toe te passen in de toekomst wil ga ik de volgende tutos bekijken en de eigen doc te lezen mocht ik ergens tegen aan lopen:
 
+* [Install Sass](https://sass-lang.com/install)
+
+* [Sass Basics](https://sass-lang.com/guide)
+
 * [Sass Crash Course](https://www.youtube.com/watch?v=nu5mdN2JIwM)
 
 * [Sass Crash Course](https://www.youtube.com/watch?v=_a5j7KoflTs)
