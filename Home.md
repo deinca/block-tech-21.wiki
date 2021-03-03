@@ -8,7 +8,7 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 * [GitHub](https://github.com/deinca/block-tech-21/wiki/GitHub-Aantekening)
 
 ### week 3
-* [Proces schetsen](#)
+* [Proces schetsen](https://github.com/deinca/block-tech-21/wiki/Proces-week-3)
 
 ### week 4
 * [App Deployment](https://github.com/deinca/block-tech-21/wiki/App-Deployment)
