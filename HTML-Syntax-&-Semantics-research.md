@@ -41,3 +41,7 @@ Er is een meneer die dit aan W3C organisatie heeft gevraagd en bleek dat je voor
 * [Page Structure Code Example](https://www.w3.org/WAI/tutorials/page-structure/example/)
 
 * [HTML5 Semantic Tags: What Are They and How To Use Them!](https://www.semrush.com/blog/semantic-html5-guide/)
+
+### HTML semantisch kloppend 
+**Voorbeeld**
+* [MDN semantic example website](https://mdn.github.io/learning-area/html/introduction-to-html/document_and_website_structure/#)
