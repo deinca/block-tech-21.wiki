@@ -35,3 +35,5 @@ Meer over Form en input zoals afbeeldingen voorbeelden
 
 Er is een meneer die dit aan W3C organisatie heeft gevraagd en bleek dat je voor groepen met producten `<article>` nesting semantisch klopt en ul niet.
 * [W3C antwoord via de mail: Is it a good practice to put <article>s inside <li>s?](https://lists.w3.org/Archives/Public/w3c-wai-ig/2013AprJun/0176.html)
+
+* [Page Structure Code Example](https://www.w3.org/WAI/tutorials/page-structure/example/)
