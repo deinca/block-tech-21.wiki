@@ -27,3 +27,4 @@ Hierdoor heeft het mij 7 uur gekost om dit **stapje** werkend te krijgen via her
 * [Preparing a Codebase for Heroku Deployment](https://devcenter.heroku.com/articles/preparing-a-codebase-for-heroku-deployment)
 niet veel aan de doc gehad van heroku zelf... maar goed..
 * [https://devcenter.heroku.com/articles/error-codes#h10-app-crashed](https://devcenter.heroku.com/articles/error-codes#h10-app-crashed)
+* [https://docs.npmjs.com/cli/v7/using-npm/scripts](https://docs.npmjs.com/cli/v7/using-npm/scripts)
