@@ -31,9 +31,11 @@ Meer over Form en input zoals afbeeldingen voorbeelden
 ** In WEEK 4 toegevoegd ** omdat ik wilde weten wat de beste manier is om producten op een juiste manier in html te plaatsen.
 * [Using HTML sections and outlines](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_HTML_sections_and_outlines)
 * [Is it semantically correct to nest an <article> element within a <li> element?](https://stackoverflow.com/questions/4331975/is-it-semantically-correct-to-nest-an-article-element-within-a-li-element)
-* [Is it a good practice to put <article>s inside <li>s?](https://stackoverflow.com/questions/16213214/is-it-a-good-practice-to-put-articles-inside-lis)
+* [Is it a good practice to put 'article's inside li's?](https://stackoverflow.com/questions/16213214/is-it-a-good-practice-to-put-articles-inside-lis)
 
 Er is een meneer die dit aan W3C organisatie heeft gevraagd en bleek dat je voor groepen met producten `<article>` nesting semantisch klopt en ul niet.
-* [W3C antwoord via de mail: Is it a good practice to put <article>s inside <li>s?](https://lists.w3.org/Archives/Public/w3c-wai-ig/2013AprJun/0176.html)
 
+* [W3C antwoord via de mail: Is it a good practice to put article's inside li's?](https://lists.w3.org/Archives/Public/w3c-wai-ig/2013AprJun/0176.html)
+
+### headings
 * [Page Structure Code Example](https://www.w3.org/WAI/tutorials/page-structure/example/)
