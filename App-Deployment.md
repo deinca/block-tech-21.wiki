@@ -46,6 +46,9 @@ Dit heb ik opgelost door dit toe te voegen:
 mongoose.connect(uri, { `useFindAndModify: false `}); 
 * [Deprecation Warnings: findAndModify()](https://mongoosejs.com/docs/deprecations.html#findandmodify)
 
+### Uploading file middleware for mongoDb multer node.js
+[How to upload/store images in MongoDB using Node.js, Express & Multer](https://bezkoder.com/node-js-upload-store-images-mongodb/#Create_middleware_for_uploading_038_storing_image)
+
 ## In het kort
 Het is belangrijk dat je kijkt naar:
 
