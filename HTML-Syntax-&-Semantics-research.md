@@ -39,3 +39,5 @@ Er is een meneer die dit aan W3C organisatie heeft gevraagd en bleek dat je voor
 
 ### headings
 * [Page Structure Code Example](https://www.w3.org/WAI/tutorials/page-structure/example/)
+
+* [HTML5 Semantic Tags: What Are They and How To Use Them!](https://www.semrush.com/blog/semantic-html5-guide/)
