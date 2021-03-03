@@ -20,6 +20,9 @@ Hierdoor heeft het mij 7 uur gekost om dit **stapje** werkend te krijgen via her
 * [Causes of Heroku H10-App Crashed Error And How To Solve Them | Top 3 error newbies always have](https://www.youtube.com/watch?v=68iCwSmSIvA)
 * [Deploy your first App with Heroku and Node.js](https://www.youtube.com/watch?v=MxfxiR8TVNU&t=223s)
 
+*[TUTORIAL: Configuring Your IP Whitelist in MongoDB Atlas](https://www.youtube.com/watch?v=leNNivaQbDY)
+*[Mongoose Connections](https://mongoosejs.com/docs/connections.html)
+
 👎 Bronnen die wat minder relevant waren voor mij maar mij wel voor inspiratie hielp om verder te zoeken op bepaalde termen
 
 * [Causes of Heroku H10-App Crashed Error And How To Solve Them](https://dev.to/lawrence_eagles/causes-of-heroku-h10-app-crashed-error-and-how-to-solve-them-3jnl#:~:text=This%20error%20is%20thrown%20in,App%20crashed%20error%20code%20message.)
