@@ -20,17 +20,6 @@ Hierdoor heeft het mij 7 uur gekost om dit **stapje** werkend te krijgen via her
 * [Causes of Heroku H10-App Crashed Error And How To Solve Them | Top 3 error newbies always have](https://www.youtube.com/watch?v=68iCwSmSIvA)
 * [Deploy your first App with Heroku and Node.js](https://www.youtube.com/watch?v=MxfxiR8TVNU&t=223s)
 
-### Fixing error H13 on heroku
-* [TUTORIAL: Configuring Your IP Whitelist in MongoDB Atlas](https://www.youtube.com/watch?v=leNNivaQbDY)
-
-* [Mongoose Connections](https://mongoosejs.com/docs/connections.html)
-
-* [H13 issue github](https://github.com/Automattic/mongoose/issues/9732)
-
-* [H13 - Connection closed without response](https://devcenter.heroku.com/articles/error-codes#h13-connection-closed-without-response)
-
-* [Deprecation Warnings: findAndModify()](https://mongoosejs.com/docs/deprecations.html#findandmodify)
-
 👎 Bronnen die wat minder relevant waren voor mij maar mij wel voor inspiratie hielp om verder te zoeken op bepaalde termen
 
 * [Causes of Heroku H10-App Crashed Error And How To Solve Them](https://dev.to/lawrence_eagles/causes-of-heroku-h10-app-crashed-error-and-how-to-solve-them-3jnl#:~:text=This%20error%20is%20thrown%20in,App%20crashed%20error%20code%20message.)
@@ -39,6 +28,23 @@ Hierdoor heeft het mij 7 uur gekost om dit **stapje** werkend te krijgen via her
 niet veel aan de doc gehad van heroku zelf... maar goed..
 * [https://devcenter.heroku.com/articles/error-codes#h10-app-crashed](https://devcenter.heroku.com/articles/error-codes#h10-app-crashed)
 * [npm scripts](https://docs.npmjs.com/cli/v7/using-npm/scripts)
+
+### Fixing error H13 on heroku
+Ik kwam de volgende dag achter dat ik er connecties errors waren via mijn app hiervoor heb ik de onderstaande bronnen gebruikt om mijn connectie te verbeteren
+
+* [TUTORIAL: Configuring Your IP Whitelist in MongoDB Atlas](https://www.youtube.com/watch?v=leNNivaQbDY)
+
+* [Mongoose Connections](https://mongoosejs.com/docs/connections.html)
+
+* [H13 issue github](https://github.com/Automattic/mongoose/issues/9732)
+
+* [H13 - Connection closed without response](https://devcenter.heroku.com/articles/error-codes#h13-connection-closed-without-response)
+
+### Updating error fixing
+Ook kwam ik er achter dat ik een findAndModify parameter moest zetten bij de conection object in mijn index.js.
+Dit heb ik opgelost door dit toe te voegen:
+mongoose.connect(uri, { `useFindAndModify: false `}); 
+* [Deprecation Warnings: findAndModify()](https://mongoosejs.com/docs/deprecations.html#findandmodify)
 
 ## In het kort
 Het is belangrijk dat je kijkt naar:
