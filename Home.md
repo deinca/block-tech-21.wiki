@@ -40,5 +40,4 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 * [App Deployment](https://github.com/deinca/block-tech-21/wiki/App-Deployment)
 
 #### Future plans
-Sass vs Scss
-* [sass vs scss - what's the difference and which should you use?](https://www.youtube.com/watch?v=TymGwiNMlh0)
+* [Sass vs Scss](https://github.com/deinca/block-tech-21/wiki/Sass-vs-Scss)
