@@ -27,4 +27,17 @@ Hierdoor heeft het mij 7 uur gekost om dit **stapje** werkend te krijgen via her
 * [Preparing a Codebase for Heroku Deployment](https://devcenter.heroku.com/articles/preparing-a-codebase-for-heroku-deployment)
 niet veel aan de doc gehad van heroku zelf... maar goed..
 * [https://devcenter.heroku.com/articles/error-codes#h10-app-crashed](https://devcenter.heroku.com/articles/error-codes#h10-app-crashed)
-* [https://docs.npmjs.com/cli/v7/using-npm/scripts](https://docs.npmjs.com/cli/v7/using-npm/scripts)
+* [npm scripts](https://docs.npmjs.com/cli/v7/using-npm/scripts)
+
+## In het kort
+Het is belangrijk dat je kijkt naar:
+
+je `package.json` -> chek of je `"start": "node index.js",` goed is ingesteld en of je de node enige versie heb staan.
+
+je `.env` kijkt en daar je `URI_DATABASE` heb staan want die heb je nodig voor de env variabelen in heroku.
+
+je index.js en kijk goed hoe je je .env PORT en HOST terug koppelt en zet het in variabelen 
+
+je dat een `Profile` heb aangemaakt met  daarin letterlijk ZO! : `web: node index.js`
+
+en dat je de variabelen in heroku goed de spelling checkt en of je niet overbodige onnodige fouten maakt bij het aanmaken van de env variabelen.
