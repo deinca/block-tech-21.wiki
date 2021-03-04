@@ -26,9 +26,9 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 ### Week 3
 * [Front End: (week 3) Eloquent JavaScript | H5](https://github.com/deinca/block-tech-21/wiki/Front-End:-(week-3)-Eloquent-JavaScript)
 
-* Front-end: Scope
+* [Front-end: Scope](https://github.com/deinca/block-tech-21/wiki/Front-end:-Scope)
 
-* Front-end: Context
+* [Front-end: Context](https://github.com/deinca/block-tech-21/wiki/Front-end:-Context)
 
 ### Week 4
 
