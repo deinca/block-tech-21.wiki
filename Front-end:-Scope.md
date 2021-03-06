@@ -9,7 +9,7 @@ Een ander inzicht uit de artikel van Ivaylo Gerchev, is dat ik variabelen kan ge
 #### Bronnen
 Dler Ari. (2018, June 27). Learn these core JavaScript concepts in just a few minutes. [FreeCodeCamp.org](http://freecodecamp.org/); [freeCodeCamp.org](http://freecodecamp.org/). [https://www.freecodecamp.org/news/learn-these-core-javascript-concepts-in-just-a-few-minutes-f7a16f42c1b0/](https://www.freecodecamp.org/news/learn-these-core-javascript-concepts-in-just-a-few-minutes-f7a16f42c1b0/)
 
-Ivaylo Gerchev. (2014, December 2). Demystifying JavaScript Variable Scope and Hoisting. [Sitepoint.com](http://sitepoint.com/); SitePoint. [https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/#:~:text=Each function has its own,then we create nested scope](https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/#:~:text=Each%20function%20has%20its%20own,then%20we%20create%20nested%20scope).
+Ivaylo Gerchev. (2014, December 2). Demystifying JavaScript Variable Scope and Hoisting. [Sitepoint.com](http://sitepoint.com/); SitePoint. [https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/](https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/)
 
 Kevin Chisholm (2013, February 13).  What is the difference between scope and context in JavaScript. Blog:  [https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/#:~:text=Context](https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/#:~:text=Context) is related to objects,to which a function belongs.
 
