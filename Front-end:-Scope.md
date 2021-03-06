@@ -2,13 +2,17 @@ Volgens Dler Ari is (Dler Ari, 2018) is scope gebaseerd op hoe je je boundaries 
 
 Volgens de MDN website kunnen de local(child) scopes toegang krijgen tot de globale variabelen maar niet omgekeerd. Je kan binnen een local scope ook verder nesten in child scopes. Binnen de child scopes kan je ook gebruik  maken van de globale scopes en verder toepassen in de child scopes. 
 
-Het artikel van mevrouw Rascia (Rascia, 2018), heeft mij de inzicht gegeven dat ik ook moet letten hoe ik dan variabelen moet instellen. Met andere woorden als ik met scopes werk dan moet ik opletten hoe ik const en let gebruik. Zo kan ik const gebruiken om mijn globale scope niet veranderd kan worden, wil ik dit wel dan gebruik ik let. 
+Het artikel van mevrouw Rascia (Rascia, 2018), heeft mij de inzicht gegeven dat ik op moet letten hoe ik de variabelen moet aanmaken. Met andere woorden als ik met scopes werk dan moet ik opletten hoe ik const en let gebruik. Zo kan ik een const gebruiken om een globale scope niet te kunnen veranderen in mijn hele project, wil ik dit wel dan gebruik ik let.
+
+Een ander inzicht uit de artikel van Ivaylo Gerchev, is dat ik variabelen kan gebruiken binnen een local scope. Ik kan ook shadowing, dit betekent dat ik een globale variabel aan het veranderen ben, binnen mijn local scope (Ivaylo Gerchev, 2014). Het is ook belangrijk om te weten dat je tijdens het shadowing je variabel altijd moet declareren want anders maak je kans op errors in de toekomst.
 
 #### Bronnen
 Dler Ari. (2018, June 27). Learn these core JavaScript concepts in just a few minutes. [FreeCodeCamp.org](http://freecodecamp.org/); [freeCodeCamp.org](http://freecodecamp.org/). [https://www.freecodecamp.org/news/learn-these-core-javascript-concepts-in-just-a-few-minutes-f7a16f42c1b0/](https://www.freecodecamp.org/news/learn-these-core-javascript-concepts-in-just-a-few-minutes-f7a16f42c1b0/)
 
+Ivaylo Gerchev. (2014, December 2). Demystifying JavaScript Variable Scope and Hoisting. [Sitepoint.com](http://sitepoint.com/); SitePoint. [https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/#:~:text=Each function has its own,then we create nested scope](https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/#:~:text=Each%20function%20has%20its%20own,then%20we%20create%20nested%20scope).
+
+Kevin Chisholm (2013, February 13).  What is the difference between scope and context in JavaScript. Blog:  [https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/#:~:text=Context](https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/#:~:text=Context) is related to objects,to which a function belongs.
+
 Rascia, T. (2018, February 20). Understanding Variables, Scope, and Hoisting in JavaScript. DigitalOcean; DigitalOcean. [https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript#:~:text=Scope in JavaScript refers to,declared inside of a block](https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript#:~:text=Scope%20in%20JavaScript%20refers%20to,declared%20inside%20of%20a%20block)
 
 ‌Scope - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2020, September 15). [Mozilla.org](http://mozilla.org/). [https://developer.mozilla.org/en-US/docs/Glossary/Scope](https://developer.mozilla.org/en-US/docs/Glossary/Scope)
-
-What is the difference between scope and context in JavaScript. (2013, February 13). Kevin Chisholm - Blog. https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/#:~:text=Context is related to objects,to which a function belongs.‌
