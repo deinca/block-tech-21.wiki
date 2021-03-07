@@ -7,7 +7,7 @@ Het artikel van mevrouw Rascia (Rascia, 2018), heeft mij de inzicht gegeven dat 
 Een ander inzicht uit de artikel van Ivaylo Gerchev, is dat ik variabelen kan gebruiken binnen een local scope. Ik kan ook shadowing, dit betekent dat ik een globale variabel aan het veranderen ben, binnen mijn local scope (Ivaylo Gerchev, 2014). Het is ook belangrijk om te weten dat je tijdens het shadowing je variabel altijd moet declareren want anders maak je kans op errors in de toekomst.
 
 #### Bronnen
-Dler Ari. (2018, June 27). Learn these core JavaScript concepts in just a few minutes.[https://www.freecodecamp.org/news/learn-these-core-javascript-concepts-in-just-a-few-minutes-f7a16f42c1b0/](https://www.freecodecamp.org/news/learn-these-core-javascript-concepts-in-just-a-few-minutes-f7a16f42c1b0/)
+Dler Ari. (2018, June 27). Learn these core JavaScript concepts in just a few minutes. [FreeCodeCamp.org](http://freecodecamp.org/); [freeCodeCamp.org](http://freecodecamp.org/). [https://www.freecodecamp.org/news/learn-these-core-javascript-concepts-in-just-a-few-minutes-f7a16f42c1b0/](https://www.freecodecamp.org/news/learn-these-core-javascript-concepts-in-just-a-few-minutes-f7a16f42c1b0/)
 
 Ivaylo Gerchev. (2014, December 2). Demystifying JavaScript Variable Scope and Hoisting. [Sitepoint.com](http://sitepoint.com/); SitePoint. [https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/](https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/)
 
