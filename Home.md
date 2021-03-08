@@ -36,6 +36,8 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 
 * [Front-end: Closures](https://github.com/deinca/block-tech-21/wiki/Front-end:-Closures)
 
+* [Mijn Codepen Hoisting uitprobeersel](https://codepen.io/loquino/pen/poNOXbE?editors=0012)
+
 ## Back End
 ### Week 1
 * [Back end lessen aantekeningen](https://github.com/deinca/block-tech-21/wiki/Back-end-lessen-aantekeningen)
