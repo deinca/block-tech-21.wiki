@@ -11,10 +11,10 @@ Dit lijkt mij handig om bijvoorbeeld een functie snel te testen en kijken of hij
 
 **Bronnen**
 
-Ivaylo Gerchev. “Demystifying JavaScript Variable Scope and Hoisting.” Sitepoint.com, SitePoint, 2 Dec. 2014, www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/. Accessed 7 Mar. 2021.
+Ivaylo Gerchev. (2014, December 2). Demystifying JavaScript Variable Scope and Hoisting. Sitepoint.com; SitePoint. [https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/](https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/)
 
-“Hoisting - MDN Web Docs Glossary: Definitions of Web-Related Terms | MDN.” [Mozilla.org](http://mozilla.org/), 19 Feb. 2021, [developer.mozilla.org/en-US/docs/Glossary/Hoisting](http://developer.mozilla.org/en-US/docs/Glossary/Hoisting). Accessed 7 Mar. 2021.
+Hoisting - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2021, February 19). Mozilla.org. [https://developer.mozilla.org/en-US/docs/Glossary/Hoisting](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting)
 
-Rascia, Tania. “Understanding Variables, Scope, and Hoisting in JavaScript.” DigitalOcean, DigitalOcean, 20 Feb. 2018, [www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript#:~:text=Scope in JavaScript refers to,declared inside of a block](http://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript#:~:text=Scope%20in%20JavaScript%20refers%20to,declared%20inside%20of%20a%20block). Accessed 7 Mar. 2021.
+Rascia, T. (2018, February 20). Understanding Variables, Scope, and Hoisting in JavaScript. DigitalOcean; DigitalOcean. [https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript#:~:text=Scope%20in%20JavaScript%20refers%20to,declared%20inside%20of%20a%20block](https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript#:~:text=Scope%20in%20JavaScript%20refers%20to,declared%20inside%20of%20a%20block)
 
-Raunaq Sachdev. “Hoisting in Javascript - Frontend Weekly - Medium.” Medium, Frontend Weekly, 22 Jan. 2018, [medium.com/front-end-weekly/hoisting-in-javascript-e049dc9bf086](http://medium.com/front-end-weekly/hoisting-in-javascript-e049dc9bf086). Accessed 7 Mar. 2021.
+Raunaq Sachdev. (2018, January 22). Hoisting in Javascript - Frontend Weekly - Medium. Medium; Frontend Weekly. [https://medium.com/front-end-weekly/hoisting-in-javascript-e049dc9bf086](https://medium.com/front-end-weekly/hoisting-in-javascript-e049dc9bf086)
