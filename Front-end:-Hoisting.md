@@ -8,8 +8,8 @@ Het hoisting kan je ook toepassen bij functies die niet in een variabelen zijn g
 
 Dit lijkt mij handig om bijvoorbeeld een functie snel te testen en kijken of hij het doet of bij een progressive enhancement principe dat je een bepaalde functie wilt laten uitvoeren terwijl de andere functie al ingelezen.
 
-**Bronnen**
 
+**Bronnen**
 
 Ivaylo Gerchev. “Demystifying JavaScript Variable Scope and Hoisting.” Sitepoint.com, SitePoint, 2 Dec. 2014, www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/. Accessed 7 Mar. 2021.
 
