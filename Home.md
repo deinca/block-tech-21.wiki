@@ -5,12 +5,16 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 ## Project Tech  
 ### Week 1
 * [Project Tech (week 1): Concept](https://github.com/deinca/block-tech-21/wiki/Project-Tech-(week-1):-Concept)
+
 * [GitHub](https://github.com/deinca/block-tech-21/wiki/GitHub-Aantekening)
 
-### week 3
+### Week 2
+* [Codeplan](https://github.com/deinca/block-tech-21/wiki/Front-end:-Codeplan) 
+
+### Week 3
 * [Proces schetsen](https://github.com/deinca/block-tech-21/wiki/Proces-week-3)
 
-### week 4
+### Week 4
 * [App Deployment](https://github.com/deinca/block-tech-21/wiki/App-Deployment)
 
 ## Front End
@@ -20,7 +24,9 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 
 ### Week 2
 * [Front End (week 2): Eloquent JavaScript | H15 & H18](https://github.com/deinca/block-tech-21/wiki/Front-End-(week-2):-Eloquent-JavaScript-H15-&-H18)
+
 * [Front End: Codeplan](https://github.com/deinca/block-tech-21/wiki/Front-end:-Codeplan) 
+
 * [HTML Syntax & Semantics research](https://github.com/deinca/block-tech-21/wiki/HTML-Syntax-&-Semantics-research)
 
 ### Week 3
@@ -31,7 +37,6 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 * [Front-end: Context](https://github.com/deinca/block-tech-21/wiki/Front-end:-Context)
 
 ### Week 4
-
 * [Front-end: Hoisting](https://github.com/deinca/block-tech-21/wiki/Front-end:-Hoisting)
 
 * [Front-end: Closures](https://github.com/deinca/block-tech-21/wiki/Front-end:-Closures)
