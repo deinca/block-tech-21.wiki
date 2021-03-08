@@ -34,7 +34,7 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 
 * [Front-end: Hoisting](https://github.com/deinca/block-tech-21/wiki/Front-end:-Hoisting)
 
-* [Front-end: Closures]()
+* [Front-end: Closures](https://github.com/deinca/block-tech-21/wiki/Front-end:-Closures)
 
 ## Back End
 ### Week 1
