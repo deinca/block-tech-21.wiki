@@ -38,6 +38,8 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 
 * [Mijn Codepen Hoisting uitprobeersel](https://codepen.io/loquino/pen/poNOXbE?editors=0012)
 
+* [Mijn Codepen Closures uitprobeersel](https://codepen.io/loquino/pen/KKNxyKz?editors=0010)
+
 ## Back End
 ### Week 1
 * [Back end lessen aantekeningen](https://github.com/deinca/block-tech-21/wiki/Back-end-lessen-aantekeningen)
