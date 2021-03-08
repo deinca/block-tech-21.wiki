@@ -11,5 +11,4 @@ node install express
 In de script kan je een aantal dingen toevoegen:
 start: “node index.js”
 
-# LAB 2
 
