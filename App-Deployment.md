@@ -1,3 +1,7 @@
+![Heroku Visual](https://coralogix.com/wp-content/uploads/2020/05/Heroku-Monitoring-Logging-700x365.png)
+
+> (Heroku Logs - The Complete Guide, 2020)
+
 Voor het **deploy** van mijn applicatie wil ik gebruik maken van Heroku omdat ik niet een applicatie heb die ik commercieel maar ook niet officieel (international) wil en ga lanceren. Hiervoor heb ik een aantal bronnen gezocht en bezocht om mij hierop gaande weg te helpen.
 
 ## Heroku documentation bronnen
