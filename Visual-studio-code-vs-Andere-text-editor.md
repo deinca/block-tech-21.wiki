@@ -1,1 +1,0 @@
-De reder waarom ik VS
