@@ -48,7 +48,7 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 ## Back End
 ### Week 1
 * [Back end lessen aantekeningen](https://github.com/deinca/block-tech-21/wiki/Back-end-lessen-aantekeningen)
-* [Visual studio code vs Andere text editor](https://github.com/deinca/block-tech-21/wiki/Visual-studio-code-vs-Andere-text-editor)
+* [Visual studio code vs Andere text editor](https://github.com/deinca/block-tech-21/wiki/Visual-studio-code-vs-Andere-text-editors)
 
 ### Week 2
 * [Rout en routes serveren](https://github.com/deinca/block-tech-21/wiki/Back-end-(Week-2):-Rout-en-routes-serveren)
