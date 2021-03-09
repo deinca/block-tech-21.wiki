@@ -1,4 +1,5 @@
-![Routes afbeelding](https://miro.medium.com/max/2400/1*4d92FeMpelVNUvohqf_mOQ.png)
+![Routes afbeelding](https://miro.medium.com/max/2400/1*4d92FeMpelVNUvohqf_mOQ.png) (Benson, 2020)
+
 
 Hieronder heb ik een paar belangrijke bronnen erbij gezet met informatie over rout en routes en hoe je het kan gebruiken.
 
