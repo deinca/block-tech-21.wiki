@@ -1,4 +1,4 @@
-![vscode afbeelding](https://code.visualstudio.com/opengraphimg/opengraph-home.png)
+![vscode afbeelding](https://code.visualstudio.com/opengraphimg/opengraph-home.png) (https://code.visualstudio.com/, 2021)
 
 De reden waarom ik VScode gebruik is om de volgende redenen:
 
