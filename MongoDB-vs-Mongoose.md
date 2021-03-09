@@ -1,4 +1,4 @@
-![Mongoose logo](https://miro.medium.com/max/700/1*acfAKaDI7uv5GyFnJmiPhA.png)
+![mongoose diagram](https://miro.medium.com/max/2400/1*1ZrvaemrUSjx6L4PTWVDxA.png) (Nick Karnik, 2020)
 
 De reden waarom ik voor mongoose npm module heb gekozen is omdat ik al meer dan 4 uur bezig was met mongoDB en ik kon mijn app niet verbinden met mijn mongo database.
 
