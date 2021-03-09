@@ -1,6 +1,6 @@
 ![CRUD afbeelden](https://res.cloudinary.com/practicaldev/image/fetch/s--O2cjB-id--/c_imagga_scale,f_auto,fl_progressive,h_420,q_auto,w_1000/https://thepracticaldev.s3.amazonaws.com/i/a3exuz06e9h212pandfr.png)
 
-(Gitanshu Choudhary, 2020)
+> (Gitanshu Choudhary, 2020)
 
 Hieronder vind je de bronnen die ik heb gebruikt om de CRUD methodes to te passen in mijn applicatie
 
