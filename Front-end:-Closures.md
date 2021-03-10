@@ -1,14 +1,12 @@
-Als je met closures werk kan je functies uitvoeren waarbij je gebruik kan maken van de variabelen van de globale scope en outer functie. Binnen de inner functie/closure kan je een bepaalde taak of gedrag programmeren of zelfs variabelen en functies verder nesten (Closures - JavaScript | MDN, 2021). Zo kun je het gedrag van een functie uitbreiden. 
+Als je met closures werk kan je functies uitvoeren waarbij je gebruik kan maken van de variabelen van de globale scope en outer functie. Binnen de inner functie/closure kan je een bepaalde taak of gedrag programmeren of variabelen en functies verder nesten (Closures - JavaScript | MDN, 2021). Zo kun je het gedrag van een functie uitbreiden.
 
-Het is belangrijk om te weten dat de closure het mogelijk maakt dat je outer functie altijd blijft leven en draaien. Dit komt volgens Yazeed Bzadough  omdat de outer functie in een call stack wordt gezet en van boven naar beneden worden gelezen door de JavaScript. Als de outer function niet een closure heeft dan zal JavaScript de functie eenmalig uitvoeren (2019). Dit kan handig zijn om bepaalde gedragscode te beperken. 
+Het is belangrijk om te weten dat de closure het mogelijk maakt dat je outer functie altijd blijft draaien. Volgens Yazeed Bzadough komt dit omdat de outer functie in een call stack wordt gezet en de functies van boven naar beneden worden gelezen door de JavaScript. Als de outer function niet een closure heeft dan zal JavaScript de functie eenmalig uitvoeren (2019). Dit kan handig zijn om de gedrag van een outer functie te beperken.
 
 Zo neemt Yazeed Bzadough een bankrekening als voorbeeld. Closures kan je gebruiken om functies uit te laten voeren om vervolgens ze niet meer beschikbaar te stellen in de outer function (2019).
 
-Closures kan ook handig zijn om context objecten te gebruiken om bepaalde om bepaalde variabelen te veranderen in de outer functie, of om als een constructor te gebruiken.
+Closures kunnen ook gebruikt worden samen met een loop om over een bepaalde data heen te gaan om vervolgens een verandering te brengen in een website bijvoorbeeld. Dit zijn een paar belangrijke voorbeelden die ik handig vond er zijn andere manieren en voorbeelden waar je closure kan gebruiken maar dat is niet zo relevant voor mij op dit moment.
 
-Closures kunnen ook gebruikt worden samen met een loop om over een bepalde data heen te gaan om vervolgens een een verandering te brengen in een website zijn bijvoorbeeld. Zo heb je allerlei voorbeelden waar je closure kan toepassen.
-
-De  manier van denken en code gedrag helpt je om abstracter code kan begrijpen op een advanced level.
+Tot slot de inzicht dat ik heb gekregen door de bronnen dat ik heb gelezen is dat je een manier van denken krijgt om je code gedrag op abstracter manier te programmeren.
 
 **Bronnen**
 
