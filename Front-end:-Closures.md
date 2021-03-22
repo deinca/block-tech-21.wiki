@@ -10,7 +10,7 @@ Tot slot de inzicht dat ik heb gekregen door de bronnen dat ik heb gelezen is da
 
 ### Voorbeeld in code
 ```js
-// CLOSURE 
+// CLOSURE //
 
 // Inner function uitvoeren
 function groeten (){
@@ -28,7 +28,7 @@ console.log( groeten()() ); // hiermee roep ik het closure met andere worden de 
 // -> "Hey daar! Ik vind me in de innerfunction"
 
 
-// CLOSURE DYNAMIC
+// CLOSURE DYNAMIC //
 //Hieronder laat ik zien hoe je functies dynamischer maken door closure te gebruiken
 
 function groet(naam){ // we geven de naam als parameter zodat we de value later kunnen meegeven
