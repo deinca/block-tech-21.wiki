@@ -8,6 +8,45 @@ Closures kunnen ook gebruikt worden samen met een loop om over een bepaalde data
 
 Tot slot de inzicht dat ik heb gekregen door de bronnen dat ik heb gelezen is dat je een manier van denken krijgt om je code gedrag op abstracter manier te programmeren.
 
+### Voorbeeld in code
+```js
+// CLOSURE 
+
+// Inner function uitvoeren
+function groeten (){
+  // hier bevind je in de outer function  
+  return function (){
+    // en hier bevind je in de inner funtion
+    return 'Hey daar! Ik vind me in de innerfunction';
+  }
+}
+
+console.log( groeten() ); 
+// -> dit zal de outer function loggen.
+
+console.log( groeten()() ); // hiermee roep ik het closure met andere worden de innerfunctie.
+// -> "Hey daar! Ik vind me in de innerfunction"
+
+
+// CLOSURE DYNAMIC
+//Hieronder laat ik zien hoe je functies dynamischer maken door closure te gebruiken
+
+function groet(naam){ // we geven de naam als parameter zodat we de value later kunnen meegeven
+  return function(){
+    return console.log(`Hey, ${naam}!`);
+  }  
+}
+
+
+const groetTwoPac = groet('2pac'); // bij deze variabelen geven we de parameter aan de outer function doorgeeft aan de innerfunction
+const groetEminem = groet('Eminem');
+
+groetTwoPac();
+// -> "Hey, 2pac!"
+groetEminem();
+// -> "Hey, Eminem!"
+```
+
 **Bronnen**
 
 Dler Ari. (2018, June 27). Learn these core JavaScript concepts in just a few minutes. [FreeCodeCamp.org](http://freecodecamp.org/); [freeCodeCamp.org](http://freecodecamp.org/). [https://www.freecodecamp.org/news/learn-these-core-javascript-concepts-in-just-a-few-minutes-f7a16f42c1b0/](https://www.freecodecamp.org/news/learn-these-core-javascript-concepts-in-just-a-few-minutes-f7a16f42c1b0/)
