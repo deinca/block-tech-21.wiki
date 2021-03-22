@@ -17,7 +17,7 @@ function groeten (){
   // hier bevind je in de outer function  
   return function (){
     // en hier bevind je in de inner funtion
-    return 'Hey daar! Ik vind me in de innerfunction';
+    return 'Hey daar! Ik zit in de innerfunction';
   }
 }
 
