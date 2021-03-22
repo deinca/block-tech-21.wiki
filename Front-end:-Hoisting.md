@@ -1,4 +1,4 @@
-Hoisting is een verborgen gedrag die je niet kan zien als je aan het programmeren bent in je code in JavaScript. Hoisting is niks anders dan een functie of een variabel die de voortgang geven om als eerst te worden uitgevoerd of te worden opgeroepen binnen het globale scope(Ivaylo Gerchev, 2014).
+Hoisting is een verborgen gedrag die je niet kan zien als je aan het programmeren bent in je code in JavaScript. Hoisting is niks anders dan een functie of een variabel die de voortgang krijgt om als eerst te worden uitgevoerd of te worden opgeroepen binnen het globale scope(Ivaylo Gerchev, 2014).
 
 Om de psychologie achter de Hoisting concept te begrijpen is het van belang dat we variabelen en functies kunnen declareren en initialiseren. We moeten ook weten dat  we variabelen kunnen aanmaken met de volgende keywords; JS5 `var` JS6 `let` en `const`(Rascia, 2018).
 
