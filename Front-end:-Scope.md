@@ -6,6 +6,59 @@ Het artikel van mevrouw Rascia (Rascia, 2018), heeft mij de inzicht gegeven dat 
 
 Een ander inzicht uit de artikel van Ivaylo Gerchev, is dat ik variabelen kan gebruiken binnen een local scope. Dit heet shadowing en betekent dat ik een globale variabel aan het veranderen ben, binnen mijn local scope (Ivaylo Gerchev, 2014). Het is ook belangrijk om te weten dat je tijdens het shadowing je variabel altijd moet declareren want anders maak je kans op errors in de toekomst.
 
+
+### Voorbeeld in code
+```js
+// SCOPES
+
+// Global Scpoe handling
+const rKelly = 'R. Kelly';
+const snoopDog = 'SnoopDog';
+
+
+function worldWide() {
+  // hieronder maak ik gebruik van de globale variabelen rKelly en snoopDog
+  let snoopDogSay = snoopDog + ': This is the international gang homie!'; 
+  let rKellySay = rKelly + ': I have a feat with ' + snoopDog;
+  
+  console.log(snoopDogSay);
+  // -> "SnoopDog: This is the international gang homie!"
+  console.log(rKellySay);
+  // -> "R. Kelly: I have a feat with SnoopDog"
+}
+
+// Local Scope handling
+function dutchWide() {
+  // hieronder maak ik gebruik van de locale variabelen rKelly en snoopDog
+  const lilKleine = 'Lil Kleine';
+  let lilKleineZegt = lilKleine + ': Dit is de nationaal gang gappie!';
+  
+    // local child scope handling
+    function featurings(){
+      const boef = 'Boef';
+      lilKleineZegt = lilKleine + ': Ik heb een featuring met ' + boef; // hier maakt ik gebruik van de van de local scope
+      
+      const boefZegt = boef + ': Ik zou wel een featuring willen met ' + snoopDog; // hier wordt een global variable gebruikt
+      
+      console.log(lilKleineZegt);
+      // -> "Lil Kleine: Ik heb een featuring met Boef"
+      console.log(boefZegt);
+      // -> "Boef: Ik zou wel een featuring willen met SnoopDog"
+    }
+  
+  console.log(lilKleineZegt);
+  // -> "Lil Kleine: Dit is de nationaal gang gappie!"
+  
+  // Voer Local child scope uit
+  featurings();
+};
+
+// Voer Global Scope uit
+worldWide();
+
+// Voer Local Scope uit
+dutchWide();
+```
 #### Bronnen
 Dler Ari. (2018, June 27). Learn these core JavaScript concepts in just a few minutes. FreeCodeCamp.org; [freeCodeCamp.org](http://freecodecamp.org/). [https://www.freecodecamp.org/news/learn-these-core-javascript-concepts-in-just-a-few-minutes-f7a16f42c1b0/](https://www.freecodecamp.org/news/learn-these-core-javascript-concepts-in-just-a-few-minutes-f7a16f42c1b0/)
 
