@@ -88,8 +88,15 @@ Zie code door hier [te klikken](https://github.com/deinca/block-tech-21/blob/mai
 
 
 ## Laag 3 JavaScript = Kaarsjes en toppings
-Bij deze laag wordt er JS gebruikt om de enhancement te verbeteren door aan de eindgebruiker de mogelijkheid te geven dat ze een bepaalde functionaliteit kunnen uitvoeren die hun ervaring verbeterd (door de interactie te versimpelen of dynamisch te maken). Dit is puur gemaakt voor een eindgebruiker die geen beperkingen heeft, zo kunnen andere gebruiker de javascript uitzetten en gebruiken maken van de platte HTML.
+Bij deze laag wordt er (Client)JavaScript gebruikt om de enhancement te verbeteren door aan de eindgebruiker de mogelijkheid te geven dat ze een bepaalde functionaliteiten kunnen uitvoeren die hun ervaring verbeterd (door de interactie te versimpelen of dynamisch te maken). Dit is puur gemaakt voor een eindgebruiker die geen beperkingen hebben.
+
+### Voorbeeld van mijn feature met toegepaste PE Client JS
+In mijn geval heb ik de client JavaScript gebruikt om de eindgebruikers te helpen zodat ze het profiel formulier zo goed mogelijk in te vullen voordat het opgeslagen wordt in de database. De feature kan nu dynamischer gebruikt worden doordat de gebruiker een interactie ziet tijdens het invullen van het formulier. De gebruiker krijgt de net geüploade foto te zien en de gebruiker wordt met een bericht vriendelijk gevraagd om alle velden in te vullen. Tijdens het invullen van een veld in de formulier wordt de gebruiker begeleid met de kleur groen als hij een veld goed heeft ingevuld. Als de veld niet is ingevuld of niet geldig is dan wordt dit de kleur rood aangegeven.
+
 ![Voorbeeld van mijn feature met P.E. javascript](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/d696a6fd-b930-4d7e-9258-7304120d97f1/PE_JS.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210323T004854Z&X-Amz-Expires=86400&X-Amz-Signature=62eebca5e4c0b1a853bce966108c9cf5079d5c0ef1e76a5bec0ca91059bb8e67&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22PE_JS.png%22) 
+
+Zie code door op het volgen te klikken: [JavaScript](https://github.com/deinca/block-tech-21/blob/main/static/public/functions.js)
+> Gebruik de sneltoetsen tegelijkertijd `ctrl + t` of `cmd + t` om de pagina in een aparte tabblad te openen. 
 
 
 
