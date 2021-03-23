@@ -100,8 +100,8 @@ In mijn geval heb ik de client JavaScript gebruikt om de eindgebruikers te helpe
 Zie code door op het volgen te klikken: [JavaScript](https://github.com/deinca/block-tech-21/blob/main/static/public/functions.js)
 > Gebruik de sneltoetsen tegelijkertijd `ctrl + t` of `cmd + t` om de pagina in een aparte tabblad te openen. 
 
-
-
+#### Mijn feature bezoeken
+U kan de app zelf bezoeken door op volgende link te klikken: [Feature uiproberen](https://icu-app.herokuapp.com/profile).
 
 ### Bronnen
 
