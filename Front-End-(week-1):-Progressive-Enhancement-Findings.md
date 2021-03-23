@@ -104,13 +104,12 @@ Zie code door op het volgen te klikken: [JavaScript](https://github.com/deinca/b
 > Gebruik de sneltoetsen tegelijkertijd `ctrl + t` of `cmd + t` om de pagina in een aparte tabblad te openen. 
 
 ### Mijn feature bezoeken
-U kan de app zelf bezoeken door op volgende link te klikken: [Feature uiproberen](https://icu-app.herokuapp.com/profile).
+U kan de app zelf bezoeken door op volgende link te klikken: [Feature uitproberen](https://icu-app.herokuapp.com/profile).
 
 ### Bronnen
 
 [Dwyer, S](https://www.smashingmagazine.com/author/sam-dwyer/). (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? SMASHING MAGAZINE. [https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
 
 Veroude, S. (2015). Ontwikkelen met progressive enhancement · Fronteers. [Fronteers.nl](http://fronteers.nl/). [https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement](https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement)
-
 
 Craig, W. (2011, February 11). Progressive Enhancement 101: Overview and Best Practices. WebFX Blog. https://www.webfx.com/blog/web-design/progressive-enhancement/
