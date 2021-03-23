@@ -13,7 +13,6 @@ De gebruikers kunnen altijd gebruik maken van mijn profiel pagina om een profiel
 
 ![Platte HTML Feature Deiver](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/9fb3acc0-0746-4607-8b1a-c9ded451a6d3/Platte_html.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210323T002048Z&X-Amz-Expires=86400&X-Amz-Signature=1c0b45d2520808e3d9802ec446efffa1f4cc44bfabc6f108f3823798b346c8b7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Platte_html.png%22)
 
-#### Voorbeeld in een gif
 
 
 Zie mijn code:
@@ -85,8 +84,11 @@ Door CSS pas ik toe zodat de eind gebruiker een beter layout krijgt te zien.
  
 ![Voorbeeld van mijn feature met CSS](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/e880406c-2c8c-484b-ac2a-9947ddfbf717/Platte_css.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210323T003341Z&X-Amz-Expires=86400&X-Amz-Signature=91503b4f6608e9bb372b16a709125cc4b897b01c3047a90c5e2b97ff6f8acc45&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Platte_css.png%22)
 
+
+
 Zie code door hier [te klikken](https://github.com/deinca/block-tech-21/blob/main/static/public/styles.css)
 > Gebruik de sneltoetsen tegelijkertijd `ctrl + t` of `cmd + t` om de pagina in een aparte tabblad te openen. 
+
 
 
 ## Laag 3 JavaScript = Kaarsjes en toppings
