@@ -2,21 +2,6 @@
 
 Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of niet doen zijn door gelinkt dan kunt u altijd mij een issue sturen.
 
-## Project Tech  
-### Week 1
-* [Project Tech (week 1): Concept](https://github.com/deinca/block-tech-21/wiki/Project-Tech-(week-1):-Concept)
-
-* [GitHub](https://github.com/deinca/block-tech-21/wiki/GitHub-Aantekening)
-
-### Week 2
-* [Codeplan](https://github.com/deinca/block-tech-21/wiki/Front-end:-Codeplan) 
-
-### Week 3
-* [Proces schetsen](https://github.com/deinca/block-tech-21/wiki/Proces-week-3)
-
-### Week 4
-* [App Deployment](https://github.com/deinca/block-tech-21/wiki/App-Deployment)
-
 ## Front End
 ### Week 1
 * [Front End (week 1): Progressive Enhancement Findings](https://github.com/deinca/block-tech-21/wiki/Front-End-(week-1):-Progressive-Enhancement-Findings)
@@ -64,3 +49,19 @@ Hieronder kunt u alle content op volgorde vinden. Mocht er iets niet kloppen of 
 
 #### Future plans
 * [Sass vs Scss](https://github.com/deinca/block-tech-21/wiki/Sass-vs-Scss)
+
+
+## Project Tech  
+### Week 1
+* [Project Tech (week 1): Concept](https://github.com/deinca/block-tech-21/wiki/Project-Tech-(week-1):-Concept)
+
+* [GitHub](https://github.com/deinca/block-tech-21/wiki/GitHub-Aantekening)
+
+### Week 2
+* [Codeplan](https://github.com/deinca/block-tech-21/wiki/Front-end:-Codeplan) 
+
+### Week 3
+* [Proces schetsen](https://github.com/deinca/block-tech-21/wiki/Proces-week-3)
+
+### Week 4
+* [App Deployment](https://github.com/deinca/block-tech-21/wiki/App-Deployment)
