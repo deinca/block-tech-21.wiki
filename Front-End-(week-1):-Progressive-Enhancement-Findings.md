@@ -14,7 +14,7 @@ De gebruikers kunnen altijd gebruik maken van mijn profiel pagina om een profiel
 ![Platte HTML Feature Deiver](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/9fb3acc0-0746-4607-8b1a-c9ded451a6d3/Platte_html.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210323T002048Z&X-Amz-Expires=86400&X-Amz-Signature=1c0b45d2520808e3d9802ec446efffa1f4cc44bfabc6f108f3823798b346c8b7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Platte_html.png%22)
 
 
-
+#### Code inzien
 Zie mijn code:
 <details><summary>CLICK ME</summary>
 <p>
@@ -85,7 +85,7 @@ Door CSS pas ik toe zodat de eind gebruiker een beter layout krijgt te zien.
 ![Voorbeeld van mijn feature met CSS](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/e880406c-2c8c-484b-ac2a-9947ddfbf717/Platte_css.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210323T003341Z&X-Amz-Expires=86400&X-Amz-Signature=91503b4f6608e9bb372b16a709125cc4b897b01c3047a90c5e2b97ff6f8acc45&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Platte_css.png%22)
 
 
-
+#### Code inzien
 Zie code door hier [te klikken](https://github.com/deinca/block-tech-21/blob/main/static/public/styles.css)
 > Gebruik de sneltoetsen tegelijkertijd `ctrl + t` of `cmd + t` om de pagina in een aparte tabblad te openen. 
 
@@ -99,10 +99,11 @@ In mijn geval heb ik de client JavaScript gebruikt om de eindgebruikers te helpe
 
 ![Voorbeeld van mijn feature met P.E. javascript](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/d696a6fd-b930-4d7e-9258-7304120d97f1/PE_JS.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210323T004854Z&X-Amz-Expires=86400&X-Amz-Signature=62eebca5e4c0b1a853bce966108c9cf5079d5c0ef1e76a5bec0ca91059bb8e67&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22PE_JS.png%22) 
 
+#### Code inzien
 Zie code door op het volgen te klikken: [JavaScript](https://github.com/deinca/block-tech-21/blob/main/static/public/functions.js)
 > Gebruik de sneltoetsen tegelijkertijd `ctrl + t` of `cmd + t` om de pagina in een aparte tabblad te openen. 
 
-#### Mijn feature bezoeken
+### Mijn feature bezoeken
 U kan de app zelf bezoeken door op volgende link te klikken: [Feature uiproberen](https://icu-app.herokuapp.com/profile).
 
 ### Bronnen
