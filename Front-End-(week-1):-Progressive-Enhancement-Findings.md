@@ -14,6 +14,10 @@ De gebruikers kunnen altijd gebruik maken van mijn profiel pagina om een profiel
 
 ![Platte HTML Feature Deiver](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/9fb3acc0-0746-4607-8b1a-c9ded451a6d3/Platte_html.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210323T002048Z&X-Amz-Expires=86400&X-Amz-Signature=1c0b45d2520808e3d9802ec446efffa1f4cc44bfabc6f108f3823798b346c8b7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Platte_html.png%22)
 
+#### Voorbeeld in een gif
+
+![Gif van het platte html van deivers feature](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/67e00eb7-54fb-4894-a6df-1d3d3523ae05/Platte-html.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210323T013113Z&X-Amz-Expires=86400&X-Amz-Signature=926f4103eef2c75349526bc7fa8d67a94bf603e664ea1f4ce8f448327aa98ec0&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Platte-html.gif%22)
+
 Zie mijn code:
 <details><summary>CLICK ME</summary>
 <p>
