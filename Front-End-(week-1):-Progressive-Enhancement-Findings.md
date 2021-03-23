@@ -12,6 +12,8 @@ Zo begin je eerst met een nette en kloppend semantische HTML te bouwen. Dit zorg
 De gebruikers kunnen altijd gebruik maken van mijn profiel pagina om een profiel aan te maken zonder CSS en Client-Javascript.
 
 ![Platte HTML Feature Deiver](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/9fb3acc0-0746-4607-8b1a-c9ded451a6d3/Platte_html.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210323T002048Z&X-Amz-Expires=86400&X-Amz-Signature=1c0b45d2520808e3d9802ec446efffa1f4cc44bfabc6f108f3823798b346c8b7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Platte_html.png%22)
+[Gif-bestand Bekijken](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/4b291f2b-bd5b-4db3-9782-5407b76507c9/Platte-html-faster.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210323T042749Z&X-Amz-Expires=86400&X-Amz-Signature=10923efd6063af2ff219756a5fa0f835cd6b2e304c0921e04b28e740383e3822&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Platte-html-faster.gif%22)
+> Gebruik de sneltoetsen `ctrl` of `cmd` om de pagina in een aparte tabblad te openen. 
 
 #### Code inzien
 Zie mijn code:
@@ -82,12 +84,12 @@ De tweede laag is gericht op een gebruiksvriendelijke presentatie van een websit
 Door CSS pas ik toe zodat de eind gebruiker een beter layout krijgt te zien.
  
 ![Voorbeeld van mijn feature met CSS](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/e880406c-2c8c-484b-ac2a-9947ddfbf717/Platte_css.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210323T003341Z&X-Amz-Expires=86400&X-Amz-Signature=91503b4f6608e9bb372b16a709125cc4b897b01c3047a90c5e2b97ff6f8acc45&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Platte_css.png%22)
+[Gif-bestand Bekijken](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/b0925992-9f48-4797-ae89-12ff1d4258e9/Platte-css-faster.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210323T042838Z&X-Amz-Expires=86400&X-Amz-Signature=8f79d99778891dc61ac9ce1b45f626524873e5ae6bd8fc097a322c34e017581e&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Platte-css-faster.gif%22)
 
 
 #### Code inzien
 Zie code door hier [te klikken](https://github.com/deinca/block-tech-21/blob/main/static/public/styles.css)
-> Gebruik de sneltoetsen tegelijkertijd `ctrl + t` of `cmd + t` om de pagina in een aparte tabblad te openen. 
-
+> Gebruik de sneltoetsen `ctrl` of `cmd` om de pagina in een aparte tabblad te openen. 
 
 
 ## Laag 3 JavaScript = Kaarsjes en toppings
@@ -97,10 +99,12 @@ Bij deze laag wordt er (Client)JavaScript gebruikt om de enhancement te verbeter
 In mijn geval heb ik de client JavaScript gebruikt om de eindgebruikers te helpen zodat ze het profiel formulier zo goed mogelijk in te vullen voordat het opgeslagen wordt in de database. De feature kan nu dynamischer gebruikt worden doordat de gebruiker een interactie ziet tijdens het invullen van het formulier. De gebruiker krijgt de net geüploade foto te zien en de gebruiker wordt met een bericht vriendelijk gevraagd om alle velden in te vullen. Tijdens het invullen van een veld in de formulier wordt de gebruiker begeleid met de kleur groen als hij een veld goed heeft ingevuld. Als de veld niet is ingevuld of niet geldig is dan wordt dit de kleur rood aangegeven.
 
 ![Voorbeeld van mijn feature met P.E. javascript](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/d696a6fd-b930-4d7e-9258-7304120d97f1/PE_JS.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210323T004854Z&X-Amz-Expires=86400&X-Amz-Signature=62eebca5e4c0b1a853bce966108c9cf5079d5c0ef1e76a5bec0ca91059bb8e67&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22PE_JS.png%22) 
+[Gif-bestand Bekijken](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/c1354d2f-23ac-417d-b8fa-a0156e8d9d8c/Pe-js-v2.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210323T042845Z&X-Amz-Expires=86400&X-Amz-Signature=94d292f9bd6e24f4e0f174e857b0ae702c7e21f6decf6bfbfe058debea152d6f&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Pe-js-v2.gif%22)
+
 
 #### Code inzien
 Zie code door op het volgen te klikken: [JavaScript](https://github.com/deinca/block-tech-21/blob/main/static/public/functions.js)
-> Gebruik de sneltoetsen tegelijkertijd `ctrl + t` of `cmd + t` om de pagina in een aparte tabblad te openen. 
+> Gebruik de sneltoetsen `ctrl` of `cmd` om de pagina in een aparte tabblad te openen. 
 
 ### Mijn feature bezoeken
 U kan de app zelf bezoeken door op volgende link te klikken: [Feature uitproberen](https://icu-app.herokuapp.com/profile).
