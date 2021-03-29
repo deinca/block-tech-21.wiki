@@ -21,57 +21,67 @@ Zie mijn code:
 <p>
 
 ```html
-<body>
-   <header>
-      <h1> <a href="/home">iCu matching app</a></h1>
-      <nav>
-         <h2>Menu</h2>
-         <ul>
-            <li> <a href="/home">Gamers </a></li>
-            <li> <a href="/matches">Matches</a></li>
-            <li> <a href="/profile">Profiel Bewerken</a></li>
-         </ul>
-      </nav>
-   </header>
-   <main>
-      <article>
-         <h2 class="content-center">Profiel pagina</h2>
-         <p class="content-center">Hallo iCu Gast! om te kunnen matchen met andere gamers, is het nodig dat je hieronder je gegevens aan ons door geeft. </p>
-      </article>
-      <article class="form-box">
-         <h2>Profiel gegevens bewerken</h2>
-         <form id="profile-form" action="/profile" method="post" enctype="multipart/form-data">
-            <h3>Stel een profiel foto in:</h3>
-            <p><label for="image">Profiel foto uploaden:  <span id="imageSpace"><img class="ava-prvu" src="/static/images/def-gamer.png" id="avatarPreview" alt="Avatar preview"></span><input id="image" type="file" name="filename" accept="image/*" required=""></label></p>
-            <h3>Stel je profielnaam in:</h3>
-            <p><label for="name">Vul je naam:  <input type="text" id="name" name="username" placeholder="Voorbeeld Naam"></label></p>
-            <h3>Stel je favoriete game in:</h3>
-            <p>
-               <label for="games">
-                  Kies uit: 
-                  <select id="games" name="game" required="">
-                     <option value="" selected="">Voorbeeld Game... </option>
-                     <option>Apex</option>
-                     <option>Tekken</option>
-                     <option>COD Warzone</option>
-                     <option>Mortal Combat</option>
-                     <option>Leage of Legends</option>
-                  </select>
-               </label>
-            </p>
-            <h3>Stel je favoriete character in:</h3>
-            <p><label for="favmain">Vul de naam van je favorite character:  <input id="favmain" type="text" name="character" placeholder="Voorbeeld Character"></label></p>
-            <section>
+<!DOCTYPE html>
+<html lang="nl">
+   <head>
+      <title>Welkom in de iCu matching webapp</title>
+      <meta charset="UTF-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="/static/public/styles.css">
+      <style>@media print {#ghostery-tracker-tally {display:none !important}}</style>
+      <script src="chrome-extension://ocggccaacacpienfcgmgcihoombokbbj/pages/client/livestartpage-message-add.js"></script>
+   </head>
+   <body>
+      <header>
+         <h1> <a href="/home">iCu matching app</a></h1>
+         <nav>
+            <h2>Menu</h2>
+            <ul>
+               <li> <a href="/home">Gamers </a></li>
+               <li> <a href="/matches">Matches</a></li>
+               <li> <a href="/profile">Profiel Bewerken</a></li>
+            </ul>
+         </nav>
+      </header>
+      <main>
+         <article>
+            <h2 class="content-center">Profiel pagina</h2>
+            <p class="content-center">Hallo iCu Gast! om te kunnen matchen met andere gamers, is het nodig dat je hieronder je gegevens aan ons door geeft. </p>
+         </article>
+         <article class="form-box">
+            <h2>Profiel gegevens bewerken</h2>
+            <form id="profile-form" action="/profile" method="post" enctype="multipart/form-data">
+               <h3>Stel een profiel foto in:</h3>
+               <p><label for="image">Profiel foto uploaden:  <span id="imageSpace"><img class="ava-prvu" src="/static/images/def-gamer.png" id="avatarPreview" alt="Avatar preview"></span><input id="image" type="file" name="filename" accept="image/*" required=""></label></p>
+               <h3>Stel je profielnaam in:</h3>
+               <p><label for="name">Vul je naam:  <input type="text" id="name" name="username" placeholder="Voorbeeld Naam"></label></p>
+               <h3>Stel je favoriete game in:</h3>
+               <p>
+                  <label for="games">
+                     Kies uit: 
+                     <select id="games" name="game" required="">
+                        <option value="" selected="">Voorbeeld Game... </option>
+                        <option>Apex</option>
+                        <option>Tekken</option>
+                        <option>COD Warzone</option>
+                        <option>Mortal Combat</option>
+                        <option>Leage of Legends</option>
+                     </select>
+                  </label>
+               </p>
+               <h3>Stel je favoriete character in:</h3>
+               <p><label for="favmain">Vul de naam van je favorite character:  <input id="favmain" type="text" name="character" placeholder="Voorbeeld Character"></label></p>
                <p><button class="button massage" type="submit" id="extraCheck">Opslaan</button><span class="hide" id="massage"></span></p>
-            </section>
-         </form>
-      </article>
-   </main>
-   <footer>
-      <p>Copyright iCu 2021</p>
-   </footer>
-   <script src="/static/public/functions.js"></script>
-</body>
+            </form>
+         </article>
+      </main>
+      <footer>
+         <p>Copyright iCu 2021</p>
+      </footer>
+      <script src="/static/public/functions.js"></script>
+   </body>
+</html>
 ```
 </p>
 </details>
