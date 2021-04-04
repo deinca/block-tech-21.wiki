@@ -12,7 +12,7 @@ Zo begin je eerst met een nette en kloppend semantische HTML te bouwen. Dit zorg
 De gebruikers kunnen altijd gebruik maken van mijn profiel pagina om een profiel aan te maken zonder CSS en Client-Javascript.
 
 ![Platte HTML Feature Deiver](https://raw.githubusercontent.com/deinca/block-tech-21/main/assets/PE%20screenshots/Platte%20html.png)
-[Gif-bestand Bekijken](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/4b291f2b-bd5b-4db3-9782-5407b76507c9/Platte-html-faster.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210324%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210324T130728Z&X-Amz-Expires=86400&X-Amz-Signature=5dc84850d2839803d9e302bd92665d534e0fb33724687674355320d94783b458&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Platte-html-faster.gif%22)
+
 > Gebruik de sneltoetsen `ctrl` of `cmd` om de pagina in een aparte tabblad te openen. 
 
 #### Code inzien
@@ -94,7 +94,7 @@ De tweede laag is gericht op een gebruiksvriendelijke presentatie van een websit
 Door CSS pas ik toe zodat de eind gebruiker een beter layout krijgt te zien.
  
 ![Voorbeeld van mijn feature met CSS](https://raw.githubusercontent.com/deinca/block-tech-21/main/assets/PE%20screenshots/Platte%20css.png)
-[Gif-bestand Bekijken](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/b0925992-9f48-4797-ae89-12ff1d4258e9/Platte-css-faster.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210323T042838Z&X-Amz-Expires=86400&X-Amz-Signature=8f79d99778891dc61ac9ce1b45f626524873e5ae6bd8fc097a322c34e017581e&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Platte-css-faster.gif%22)
+
 
 
 #### Code inzien
@@ -109,7 +109,6 @@ Bij deze laag wordt er (Client)JavaScript gebruikt om de enhancement te verbeter
 In mijn geval heb ik de client JavaScript gebruikt om de eindgebruikers te helpen zodat ze het profiel formulier zo goed mogelijk in te vullen voordat het opgeslagen wordt in de database. De feature kan nu dynamischer gebruikt worden doordat de gebruiker een interactie ziet tijdens het invullen van het formulier. De gebruiker krijgt de net geüploade foto te zien en de gebruiker wordt met een bericht vriendelijk gevraagd om alle velden in te vullen. Tijdens het invullen van een veld in de formulier wordt de gebruiker begeleid met de kleur groen als hij een veld goed heeft ingevuld. Als de veld niet is ingevuld of niet geldig is dan wordt dit de kleur rood aangegeven.
 
 ![Voorbeeld van mijn feature met P.E. javascript](https://raw.githubusercontent.com/deinca/block-tech-21/main/assets/PE%20screenshots/PE%20JS.png) 
-[Gif-bestand Bekijken](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/c1354d2f-23ac-417d-b8fa-a0156e8d9d8c/Pe-js-v2.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210323%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210323T042845Z&X-Amz-Expires=86400&X-Amz-Signature=94d292f9bd6e24f4e0f174e857b0ae702c7e21f6decf6bfbfe058debea152d6f&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Pe-js-v2.gif%22)
 
 
 #### Code inzien
